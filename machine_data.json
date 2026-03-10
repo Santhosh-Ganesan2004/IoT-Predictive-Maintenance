@@ -1,0 +1,7002 @@
+[
+  {
+    "timestamp": "2026-02-10T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 1,
+    "degradation": 0,
+    "vibration": 1.0164127718610196
+  },
+  {
+    "timestamp": "2026-02-10T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 2,
+    "degradation": 0,
+    "vibration": 0.9951873773464464
+  },
+  {
+    "timestamp": "2026-02-10T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 3,
+    "degradation": 0,
+    "vibration": 1.001232879373736
+  },
+  {
+    "timestamp": "2026-02-10T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 4,
+    "degradation": 0,
+    "vibration": 1.005529970783499
+  },
+  {
+    "timestamp": "2026-02-10T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 5,
+    "degradation": 0,
+    "vibration": 0.9889295635865166
+  },
+  {
+    "timestamp": "2026-02-10T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 6,
+    "degradation": 0,
+    "vibration": 1.0180049737226364
+  },
+  {
+    "timestamp": "2026-02-10T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 7,
+    "degradation": 0,
+    "vibration": 0.9817693841439262
+  },
+  {
+    "timestamp": "2026-02-10T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 8,
+    "degradation": 0,
+    "vibration": 0.9982633644497272
+  },
+  {
+    "timestamp": "2026-02-10T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 9,
+    "degradation": 0,
+    "vibration": 1.0105117973596693
+  },
+  {
+    "timestamp": "2026-02-10T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 10,
+    "degradation": 0,
+    "vibration": 0.9835173283879126
+  },
+  {
+    "timestamp": "2026-02-10T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 11,
+    "degradation": 0,
+    "vibration": 0.9837947092814461
+  },
+  {
+    "timestamp": "2026-02-10T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 12,
+    "degradation": 0,
+    "vibration": 1.019441685602818
+  },
+  {
+    "timestamp": "2026-02-10T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 13,
+    "degradation": 0,
+    "vibration": 1.018525322963253
+  },
+  {
+    "timestamp": "2026-02-10T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 14,
+    "degradation": 0,
+    "vibration": 0.9942847665397493
+  },
+  {
+    "timestamp": "2026-02-10T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 15,
+    "degradation": 0,
+    "vibration": 1.0075262015362223
+  },
+  {
+    "timestamp": "2026-02-10T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 16,
+    "degradation": 0,
+    "vibration": 1.0181614059518194
+  },
+  {
+    "timestamp": "2026-02-10T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 17,
+    "degradation": 0,
+    "vibration": 0.9879340335597616
+  },
+  {
+    "timestamp": "2026-02-10T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 18,
+    "degradation": 0,
+    "vibration": 0.9942647392787601
+  },
+  {
+    "timestamp": "2026-02-10T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 19,
+    "degradation": 0,
+    "vibration": 1.0144085373565128
+  },
+  {
+    "timestamp": "2026-02-10T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 20,
+    "degradation": 0,
+    "vibration": 1.0007689057702933
+  },
+  {
+    "timestamp": "2026-02-10T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 21,
+    "degradation": 0,
+    "vibration": 0.9859444014380648
+  },
+  {
+    "timestamp": "2026-02-10T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 22,
+    "degradation": 0,
+    "vibration": 1.0073885278959462
+  },
+  {
+    "timestamp": "2026-02-10T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 23,
+    "degradation": 0,
+    "vibration": 1.0167920445942127
+  },
+  {
+    "timestamp": "2026-02-11T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 24,
+    "degradation": 0,
+    "vibration": 1.0013560807648019
+  },
+  {
+    "timestamp": "2026-02-11T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 25,
+    "degradation": 0,
+    "vibration": 0.9944364297658663
+  },
+  {
+    "timestamp": "2026-02-11T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 26,
+    "degradation": 0,
+    "vibration": 0.9995862647532874
+  },
+  {
+    "timestamp": "2026-02-11T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 27,
+    "degradation": 0,
+    "vibration": 0.9901192763811081
+  },
+  {
+    "timestamp": "2026-02-11T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 28,
+    "degradation": 0,
+    "vibration": 1.000614819462001
+  },
+  {
+    "timestamp": "2026-02-11T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 29,
+    "degradation": 0,
+    "vibration": 1.0068414978891913
+  },
+  {
+    "timestamp": "2026-02-11T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 30,
+    "degradation": 0.12,
+    "vibration": 1.1854406783216034
+  },
+  {
+    "timestamp": "2026-02-11T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 31,
+    "degradation": 0.12,
+    "vibration": 1.1987569340900945
+  },
+  {
+    "timestamp": "2026-02-11T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 32,
+    "degradation": 0.12,
+    "vibration": 1.1848441578877162
+  },
+  {
+    "timestamp": "2026-02-11T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 33,
+    "degradation": 0.12,
+    "vibration": 1.1983568149761865
+  },
+  {
+    "timestamp": "2026-02-11T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 34,
+    "degradation": 0.12,
+    "vibration": 1.195734002047505
+  },
+  {
+    "timestamp": "2026-02-11T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 35,
+    "degradation": 0.24,
+    "vibration": 1.3650644252625939
+  },
+  {
+    "timestamp": "2026-02-11T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 36,
+    "degradation": 0.24,
+    "vibration": 1.3763787589846392
+  },
+  {
+    "timestamp": "2026-02-11T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 37,
+    "degradation": 0.24,
+    "vibration": 1.3534304144838354
+  },
+  {
+    "timestamp": "2026-02-11T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 38,
+    "degradation": 0.24,
+    "vibration": 1.3685092598260455
+  },
+  {
+    "timestamp": "2026-02-11T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 39,
+    "degradation": 0.24,
+    "vibration": 1.3475455631912503
+  },
+  {
+    "timestamp": "2026-02-11T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 40,
+    "degradation": 0.36,
+    "vibration": 1.5334440560254485
+  },
+  {
+    "timestamp": "2026-02-11T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 41,
+    "degradation": 0.36,
+    "vibration": 1.5531866389562572
+  },
+  {
+    "timestamp": "2026-02-11T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 42,
+    "degradation": 0.36,
+    "vibration": 1.551066631151604
+  },
+  {
+    "timestamp": "2026-02-11T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 43,
+    "degradation": 0.36,
+    "vibration": 1.535941924604416
+  },
+  {
+    "timestamp": "2026-02-11T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 44,
+    "degradation": 0.36,
+    "vibration": 1.5240234695451536
+  },
+  {
+    "timestamp": "2026-02-11T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 45,
+    "degradation": 0.48,
+    "vibration": 1.7070858239337166
+  },
+  {
+    "timestamp": "2026-02-11T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 46,
+    "degradation": 0.48,
+    "vibration": 1.7295602168751627
+  },
+  {
+    "timestamp": "2026-02-11T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 47,
+    "degradation": 0.48,
+    "vibration": 1.7195167366388555
+  },
+  {
+    "timestamp": "2026-02-12T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 48,
+    "degradation": 0.48,
+    "vibration": 1.7374603101869888
+  },
+  {
+    "timestamp": "2026-02-12T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 49,
+    "degradation": 0.48,
+    "vibration": 1.7114572261939491
+  },
+  {
+    "timestamp": "2026-02-12T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 50,
+    "degradation": 0.6,
+    "vibration": 1.895841602479324
+  },
+  {
+    "timestamp": "2026-02-12T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 51,
+    "degradation": 0.6,
+    "vibration": 1.9136501248554074
+  },
+  {
+    "timestamp": "2026-02-12T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 52,
+    "degradation": 0.6,
+    "vibration": 1.9169963189532617
+  },
+  {
+    "timestamp": "2026-02-12T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 53,
+    "degradation": 0.6,
+    "vibration": 1.901126163981343
+  },
+  {
+    "timestamp": "2026-02-12T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 54,
+    "degradation": 0.6,
+    "vibration": 1.9114598261946945
+  },
+  {
+    "timestamp": "2026-02-12T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 55,
+    "degradation": 0.72,
+    "vibration": 2.0776319451866927
+  },
+  {
+    "timestamp": "2026-02-12T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 56,
+    "degradation": 0.72,
+    "vibration": 2.071781575444158
+  },
+  {
+    "timestamp": "2026-02-12T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 57,
+    "degradation": 0.72,
+    "vibration": 2.080578637230735
+  },
+  {
+    "timestamp": "2026-02-12T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 58,
+    "degradation": 0.72,
+    "vibration": 2.08376998911951
+  },
+  {
+    "timestamp": "2026-02-12T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 59,
+    "degradation": 0.72,
+    "vibration": 2.062558016918045
+  },
+  {
+    "timestamp": "2026-02-12T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 60,
+    "degradation": 0.84,
+    "vibration": 2.2769296610706182
+  },
+  {
+    "timestamp": "2026-02-12T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 61,
+    "degradation": 0.84,
+    "vibration": 2.244081639001884
+  },
+  {
+    "timestamp": "2026-02-12T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 62,
+    "degradation": 0.84,
+    "vibration": 2.2594062040650997
+  },
+  {
+    "timestamp": "2026-02-12T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 63,
+    "degradation": 0.84,
+    "vibration": 2.2459868194005908
+  },
+  {
+    "timestamp": "2026-02-12T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 64,
+    "degradation": 0.84,
+    "vibration": 2.278403623715242
+  },
+  {
+    "timestamp": "2026-02-12T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 65,
+    "degradation": 0.96,
+    "vibration": 2.4222690127367996
+  },
+  {
+    "timestamp": "2026-02-12T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 66,
+    "degradation": 0.96,
+    "vibration": 2.4452747136811324
+  },
+  {
+    "timestamp": "2026-02-12T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 67,
+    "degradation": 0.96,
+    "vibration": 2.4504815126326465
+  },
+  {
+    "timestamp": "2026-02-12T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 68,
+    "degradation": 0.96,
+    "vibration": 2.4450106019625215
+  },
+  {
+    "timestamp": "2026-02-12T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 69,
+    "degradation": 0.96,
+    "vibration": 2.451396222335255
+  },
+  {
+    "timestamp": "2026-02-12T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 70,
+    "degradation": 1.08,
+    "vibration": 2.6325945173074476
+  },
+  {
+    "timestamp": "2026-02-12T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 71,
+    "degradation": 1.08,
+    "vibration": 2.6019887020471058
+  },
+  {
+    "timestamp": "2026-02-13T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 72,
+    "degradation": 1.08,
+    "vibration": 2.6392652948054605
+  },
+  {
+    "timestamp": "2026-02-13T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 73,
+    "degradation": 1.08,
+    "vibration": 2.6250316986841615
+  },
+  {
+    "timestamp": "2026-02-13T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 74,
+    "degradation": 1.08,
+    "vibration": 2.60128317107629
+  },
+  {
+    "timestamp": "2026-02-13T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 75,
+    "degradation": 1.2000000000000002,
+    "vibration": 2.798450270869124
+  },
+  {
+    "timestamp": "2026-02-13T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 76,
+    "degradation": 1.2000000000000002,
+    "vibration": 2.7804425968089967
+  },
+  {
+    "timestamp": "2026-02-13T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 77,
+    "degradation": 1.2000000000000002,
+    "vibration": 2.814224782402938
+  },
+  {
+    "timestamp": "2026-02-13T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 78,
+    "degradation": 1.2000000000000002,
+    "vibration": 2.8164287978474016
+  },
+  {
+    "timestamp": "2026-02-13T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 79,
+    "degradation": 1.2000000000000002,
+    "vibration": 2.811033397114051
+  },
+  {
+    "timestamp": "2026-02-13T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 80,
+    "degradation": 1.3200000000000003,
+    "vibration": 2.960109500250461
+  },
+  {
+    "timestamp": "2026-02-13T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 81,
+    "degradation": 1.3200000000000003,
+    "vibration": 2.9843552083054963
+  },
+  {
+    "timestamp": "2026-02-13T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 82,
+    "degradation": 1.3200000000000003,
+    "vibration": 2.9727363352547496
+  },
+  {
+    "timestamp": "2026-02-13T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 83,
+    "degradation": 1.3200000000000003,
+    "vibration": 2.970723416001648
+  },
+  {
+    "timestamp": "2026-02-13T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 84,
+    "degradation": 1.3200000000000003,
+    "vibration": 2.9905584609986104
+  },
+  {
+    "timestamp": "2026-02-13T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 85,
+    "degradation": 1.4400000000000004,
+    "vibration": 3.1479109477681906
+  },
+  {
+    "timestamp": "2026-02-13T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 86,
+    "degradation": 1.4400000000000004,
+    "vibration": 3.1670193560167283
+  },
+  {
+    "timestamp": "2026-02-13T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 87,
+    "degradation": 1.4400000000000004,
+    "vibration": 3.1713660154408685
+  },
+  {
+    "timestamp": "2026-02-13T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 88,
+    "degradation": 1.4400000000000004,
+    "vibration": 3.1584331229962586
+  },
+  {
+    "timestamp": "2026-02-13T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 89,
+    "degradation": 1.4400000000000004,
+    "vibration": 3.177164462666333
+  },
+  {
+    "timestamp": "2026-02-13T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 90,
+    "degradation": 1.5600000000000005,
+    "vibration": 3.350240305192846
+  },
+  {
+    "timestamp": "2026-02-13T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 91,
+    "degradation": 1.5600000000000005,
+    "vibration": 3.32725482931928
+  },
+  {
+    "timestamp": "2026-02-13T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 92,
+    "degradation": 1.5600000000000005,
+    "vibration": 3.347194413354263
+  },
+  {
+    "timestamp": "2026-02-13T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 93,
+    "degradation": 1.5600000000000005,
+    "vibration": 3.359770507498048
+  },
+  {
+    "timestamp": "2026-02-13T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 94,
+    "degradation": 1.5600000000000005,
+    "vibration": 3.335100564166003
+  },
+  {
+    "timestamp": "2026-02-13T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 95,
+    "degradation": 1.6800000000000006,
+    "vibration": 3.5333435616390125
+  },
+  {
+    "timestamp": "2026-02-14T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 96,
+    "degradation": 1.6800000000000006,
+    "vibration": 3.5389644784388934
+  },
+  {
+    "timestamp": "2026-02-14T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 97,
+    "degradation": 1.6800000000000006,
+    "vibration": 3.5017367209114356
+  },
+  {
+    "timestamp": "2026-02-14T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 98,
+    "degradation": 1.6800000000000006,
+    "vibration": 3.5235914416640575
+  },
+  {
+    "timestamp": "2026-02-14T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 99,
+    "degradation": 1.6800000000000006,
+    "vibration": 3.512783728864411
+  },
+  {
+    "timestamp": "2026-02-14T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 100,
+    "degradation": 1.8000000000000007,
+    "vibration": 3.7085687794271696
+  },
+  {
+    "timestamp": "2026-02-14T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 101,
+    "degradation": 1.8000000000000007,
+    "vibration": 3.7129371805442646
+  },
+  {
+    "timestamp": "2026-02-14T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 102,
+    "degradation": 1.8000000000000007,
+    "vibration": 3.7190891408395337
+  },
+  {
+    "timestamp": "2026-02-14T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 103,
+    "degradation": 1.8000000000000007,
+    "vibration": 3.6949973340076063
+  },
+  {
+    "timestamp": "2026-02-14T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 104,
+    "degradation": 1.8000000000000007,
+    "vibration": 3.711604392853697
+  },
+  {
+    "timestamp": "2026-02-14T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 105,
+    "degradation": 1.9200000000000008,
+    "vibration": 3.8603748470064625
+  },
+  {
+    "timestamp": "2026-02-14T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 106,
+    "degradation": 1.9200000000000008,
+    "vibration": 3.868533420213295
+  },
+  {
+    "timestamp": "2026-02-14T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 107,
+    "degradation": 1.9200000000000008,
+    "vibration": 3.8798762797071045
+  },
+  {
+    "timestamp": "2026-02-14T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 108,
+    "degradation": 1.9200000000000008,
+    "vibration": 3.8689854435408937
+  },
+  {
+    "timestamp": "2026-02-14T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 109,
+    "degradation": 1.9200000000000008,
+    "vibration": 3.876137301300132
+  },
+  {
+    "timestamp": "2026-02-14T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 110,
+    "degradation": 2.040000000000001,
+    "vibration": 4.049269337600081
+  },
+  {
+    "timestamp": "2026-02-14T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 111,
+    "degradation": 2.040000000000001,
+    "vibration": 4.042016301062955
+  },
+  {
+    "timestamp": "2026-02-14T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 112,
+    "degradation": 2.040000000000001,
+    "vibration": 4.068227394800621
+  },
+  {
+    "timestamp": "2026-02-14T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 113,
+    "degradation": 2.040000000000001,
+    "vibration": 4.066690941065553
+  },
+  {
+    "timestamp": "2026-02-14T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 114,
+    "degradation": 2.040000000000001,
+    "vibration": 4.076794936430602
+  },
+  {
+    "timestamp": "2026-02-14T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 115,
+    "degradation": 2.160000000000001,
+    "vibration": 4.239031368820499
+  },
+  {
+    "timestamp": "2026-02-14T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 116,
+    "degradation": 2.160000000000001,
+    "vibration": 4.249500166309817
+  },
+  {
+    "timestamp": "2026-02-14T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 117,
+    "degradation": 2.160000000000001,
+    "vibration": 4.23727433649589
+  },
+  {
+    "timestamp": "2026-02-14T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 118,
+    "degradation": 2.160000000000001,
+    "vibration": 4.23736051538598
+  },
+  {
+    "timestamp": "2026-02-14T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 119,
+    "degradation": 2.160000000000001,
+    "vibration": 4.23740910293652
+  },
+  {
+    "timestamp": "2026-02-15T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 120,
+    "degradation": 2.280000000000001,
+    "vibration": 4.404502601991928
+  },
+  {
+    "timestamp": "2026-02-15T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 121,
+    "degradation": 2.280000000000001,
+    "vibration": 4.40155143912601
+  },
+  {
+    "timestamp": "2026-02-15T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 122,
+    "degradation": 2.280000000000001,
+    "vibration": 4.40338502362537
+  },
+  {
+    "timestamp": "2026-02-15T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 123,
+    "degradation": 2.280000000000001,
+    "vibration": 4.422820510403372
+  },
+  {
+    "timestamp": "2026-02-15T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 124,
+    "degradation": 2.280000000000001,
+    "vibration": 4.401547767827741
+  },
+  {
+    "timestamp": "2026-02-15T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 125,
+    "degradation": 2.4000000000000012,
+    "vibration": 4.61143542755658
+  },
+  {
+    "timestamp": "2026-02-15T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 126,
+    "degradation": 2.4000000000000012,
+    "vibration": 4.596111838847651
+  },
+  {
+    "timestamp": "2026-02-15T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 127,
+    "degradation": 2.4000000000000012,
+    "vibration": 4.589599380211361
+  },
+  {
+    "timestamp": "2026-02-15T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 128,
+    "degradation": 2.4000000000000012,
+    "vibration": 4.60197980853353
+  },
+  {
+    "timestamp": "2026-02-15T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 129,
+    "degradation": 2.4000000000000012,
+    "vibration": 4.608894648836561
+  },
+  {
+    "timestamp": "2026-02-15T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 130,
+    "degradation": 2.5200000000000014,
+    "vibration": 4.782083655619307
+  },
+  {
+    "timestamp": "2026-02-15T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 131,
+    "degradation": 2.5200000000000014,
+    "vibration": 4.763669556351447
+  },
+  {
+    "timestamp": "2026-02-15T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 132,
+    "degradation": 2.5200000000000014,
+    "vibration": 4.78564741883973
+  },
+  {
+    "timestamp": "2026-02-15T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 133,
+    "degradation": 2.5200000000000014,
+    "vibration": 4.77510367993574
+  },
+  {
+    "timestamp": "2026-02-15T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 134,
+    "degradation": 2.5200000000000014,
+    "vibration": 4.7964959855202505
+  },
+  {
+    "timestamp": "2026-02-15T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 135,
+    "degradation": 2.6400000000000015,
+    "vibration": 4.964305194986402
+  },
+  {
+    "timestamp": "2026-02-15T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 136,
+    "degradation": 2.6400000000000015,
+    "vibration": 4.957407734883881
+  },
+  {
+    "timestamp": "2026-02-15T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 137,
+    "degradation": 2.6400000000000015,
+    "vibration": 4.952498287476336
+  },
+  {
+    "timestamp": "2026-02-15T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 138,
+    "degradation": 2.6400000000000015,
+    "vibration": 4.960305510267719
+  },
+  {
+    "timestamp": "2026-02-15T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 139,
+    "degradation": 2.6400000000000015,
+    "vibration": 4.961334473992007
+  },
+  {
+    "timestamp": "2026-02-15T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 140,
+    "degradation": 2.7600000000000016,
+    "vibration": 5.1317505778849135
+  },
+  {
+    "timestamp": "2026-02-15T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 141,
+    "degradation": 2.7600000000000016,
+    "vibration": 5.1275446142864425
+  },
+  {
+    "timestamp": "2026-02-15T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 142,
+    "degradation": 2.7600000000000016,
+    "vibration": 5.126415990744784
+  },
+  {
+    "timestamp": "2026-02-15T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 143,
+    "degradation": 2.7600000000000016,
+    "vibration": 5.121162339550979
+  },
+  {
+    "timestamp": "2026-02-16T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 144,
+    "degradation": 2.7600000000000016,
+    "vibration": 5.121792296611276
+  },
+  {
+    "timestamp": "2026-02-16T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 145,
+    "degradation": 2.8800000000000017,
+    "vibration": 5.309007684290542
+  },
+  {
+    "timestamp": "2026-02-16T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 146,
+    "degradation": 2.8800000000000017,
+    "vibration": 5.326022702909601
+  },
+  {
+    "timestamp": "2026-02-16T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 147,
+    "degradation": 2.8800000000000017,
+    "vibration": 5.319694642345236
+  },
+  {
+    "timestamp": "2026-02-16T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 148,
+    "degradation": 2.8800000000000017,
+    "vibration": 5.3001986043334925
+  },
+  {
+    "timestamp": "2026-02-16T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 149,
+    "degradation": 2.8800000000000017,
+    "vibration": 5.3079682967841
+  },
+  {
+    "timestamp": "2026-02-16T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 150,
+    "degradation": 3.0000000000000018,
+    "vibration": 5.491591384505489
+  },
+  {
+    "timestamp": "2026-02-16T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 151,
+    "degradation": 3.0000000000000018,
+    "vibration": 5.497223621782998
+  },
+  {
+    "timestamp": "2026-02-16T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 152,
+    "degradation": 3.0000000000000018,
+    "vibration": 5.49523181184127
+  },
+  {
+    "timestamp": "2026-02-16T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 153,
+    "degradation": 3.0000000000000018,
+    "vibration": 5.492325386673897
+  },
+  {
+    "timestamp": "2026-02-16T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 154,
+    "degradation": 3.0000000000000018,
+    "vibration": 5.518820438983711
+  },
+  {
+    "timestamp": "2026-02-16T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 155,
+    "degradation": 3.120000000000002,
+    "vibration": 5.666329206421539
+  },
+  {
+    "timestamp": "2026-02-16T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 156,
+    "degradation": 3.120000000000002,
+    "vibration": 5.6921151901228155
+  },
+  {
+    "timestamp": "2026-02-16T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 157,
+    "degradation": 3.120000000000002,
+    "vibration": 5.664467275345997
+  },
+  {
+    "timestamp": "2026-02-16T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 158,
+    "degradation": 3.120000000000002,
+    "vibration": 5.664752158114349
+  },
+  {
+    "timestamp": "2026-02-16T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 159,
+    "degradation": 3.120000000000002,
+    "vibration": 5.698754191450316
+  },
+  {
+    "timestamp": "2026-02-16T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 160,
+    "degradation": 3.240000000000002,
+    "vibration": 5.867738197961417
+  },
+  {
+    "timestamp": "2026-02-16T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 161,
+    "degradation": 3.240000000000002,
+    "vibration": 5.8440028049622965
+  },
+  {
+    "timestamp": "2026-02-16T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 162,
+    "degradation": 3.240000000000002,
+    "vibration": 5.869356697783125
+  },
+  {
+    "timestamp": "2026-02-16T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 163,
+    "degradation": 3.240000000000002,
+    "vibration": 5.851782910785724
+  },
+  {
+    "timestamp": "2026-02-16T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 164,
+    "degradation": 3.240000000000002,
+    "vibration": 5.857383612895113
+  },
+  {
+    "timestamp": "2026-02-16T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 165,
+    "degradation": 3.360000000000002,
+    "vibration": 6.0417611867392065
+  },
+  {
+    "timestamp": "2026-02-16T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 166,
+    "degradation": 3.360000000000002,
+    "vibration": 10.581088182593188
+  },
+  {
+    "timestamp": "2026-02-16T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 167,
+    "degradation": 3.360000000000002,
+    "vibration": 6.030456903397475
+  },
+  {
+    "timestamp": "2026-02-17T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 168,
+    "degradation": 3.360000000000002,
+    "vibration": 6.041568466603074
+  },
+  {
+    "timestamp": "2026-02-17T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 169,
+    "degradation": 3.360000000000002,
+    "vibration": 6.041929317618554
+  },
+  {
+    "timestamp": "2026-02-17T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 170,
+    "degradation": 3.480000000000002,
+    "vibration": 6.210028939123429
+  },
+  {
+    "timestamp": "2026-02-17T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 171,
+    "degradation": 3.480000000000002,
+    "vibration": 6.209741421311366
+  },
+  {
+    "timestamp": "2026-02-17T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 172,
+    "degradation": 3.480000000000002,
+    "vibration": 6.209797943913118
+  },
+  {
+    "timestamp": "2026-02-17T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 173,
+    "degradation": 3.480000000000002,
+    "vibration": 6.2214887523768585
+  },
+  {
+    "timestamp": "2026-02-17T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 174,
+    "degradation": 3.480000000000002,
+    "vibration": 6.200469448297933
+  },
+  {
+    "timestamp": "2026-02-17T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 175,
+    "degradation": 3.6000000000000023,
+    "vibration": 6.412057611184688
+  },
+  {
+    "timestamp": "2026-02-17T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 176,
+    "degradation": 3.6000000000000023,
+    "vibration": 6.3946767545570395
+  },
+  {
+    "timestamp": "2026-02-17T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 177,
+    "degradation": 3.6000000000000023,
+    "vibration": 6.404387212479934
+  },
+  {
+    "timestamp": "2026-02-17T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 178,
+    "degradation": 3.6000000000000023,
+    "vibration": 6.386691479043885
+  },
+  {
+    "timestamp": "2026-02-17T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 179,
+    "degradation": 3.6000000000000023,
+    "vibration": 6.4172684531972815
+  },
+  {
+    "timestamp": "2026-02-17T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 180,
+    "degradation": 3.7200000000000024,
+    "vibration": 6.574379248448597
+  },
+  {
+    "timestamp": "2026-02-17T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 181,
+    "degradation": 3.7200000000000024,
+    "vibration": 6.580964270865272
+  },
+  {
+    "timestamp": "2026-02-17T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 182,
+    "degradation": 3.7200000000000024,
+    "vibration": 6.57856551633673
+  },
+  {
+    "timestamp": "2026-02-17T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 183,
+    "degradation": 3.7200000000000024,
+    "vibration": 6.581600794216033
+  },
+  {
+    "timestamp": "2026-02-17T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 184,
+    "degradation": 3.7200000000000024,
+    "vibration": 6.574626873841603
+  },
+  {
+    "timestamp": "2026-02-17T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 185,
+    "degradation": 3.8400000000000025,
+    "vibration": 6.749928284253411
+  },
+  {
+    "timestamp": "2026-02-17T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 186,
+    "degradation": 3.8400000000000025,
+    "vibration": 6.7622805127795775
+  },
+  {
+    "timestamp": "2026-02-17T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 187,
+    "degradation": 3.8400000000000025,
+    "vibration": 6.769136707256755
+  },
+  {
+    "timestamp": "2026-02-17T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 188,
+    "degradation": 3.8400000000000025,
+    "vibration": 6.74177558563561
+  },
+  {
+    "timestamp": "2026-02-17T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 189,
+    "degradation": 3.8400000000000025,
+    "vibration": 6.777872874252951
+  },
+  {
+    "timestamp": "2026-02-17T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 190,
+    "degradation": 3.9600000000000026,
+    "vibration": 6.958401294615147
+  },
+  {
+    "timestamp": "2026-02-17T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 191,
+    "degradation": 3.9600000000000026,
+    "vibration": 6.924824135746868
+  },
+  {
+    "timestamp": "2026-02-18T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 192,
+    "degradation": 3.9600000000000026,
+    "vibration": 6.920053840399011
+  },
+  {
+    "timestamp": "2026-02-18T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 193,
+    "degradation": 3.9600000000000026,
+    "vibration": 6.950138130543649
+  },
+  {
+    "timestamp": "2026-02-18T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 194,
+    "degradation": 3.9600000000000026,
+    "vibration": 6.936370065634628
+  },
+  {
+    "timestamp": "2026-02-18T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 195,
+    "degradation": 4.080000000000003,
+    "vibration": 7.102443006514809
+  },
+  {
+    "timestamp": "2026-02-18T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 196,
+    "degradation": 4.080000000000003,
+    "vibration": 7.1159630021694085
+  },
+  {
+    "timestamp": "2026-02-18T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 197,
+    "degradation": 4.080000000000003,
+    "vibration": 7.123243612189649
+  },
+  {
+    "timestamp": "2026-02-18T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 198,
+    "degradation": 4.080000000000003,
+    "vibration": 7.104509111081472
+  },
+  {
+    "timestamp": "2026-02-18T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 199,
+    "degradation": 4.080000000000003,
+    "vibration": 7.134463103122624
+  },
+  {
+    "timestamp": "2026-02-18T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 200,
+    "degradation": 4.200000000000003,
+    "vibration": 7.281629511795426
+  },
+  {
+    "timestamp": "2026-02-18T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 201,
+    "degradation": 4.200000000000003,
+    "vibration": 7.297447276841356
+  },
+  {
+    "timestamp": "2026-02-18T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 202,
+    "degradation": 4.200000000000003,
+    "vibration": 7.309231639892396
+  },
+  {
+    "timestamp": "2026-02-18T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 203,
+    "degradation": 4.200000000000003,
+    "vibration": 7.288381633685987
+  },
+  {
+    "timestamp": "2026-02-18T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 204,
+    "degradation": 4.200000000000003,
+    "vibration": 7.290297701018809
+  },
+  {
+    "timestamp": "2026-02-18T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 205,
+    "degradation": 4.320000000000003,
+    "vibration": 7.462264662584147
+  },
+  {
+    "timestamp": "2026-02-18T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 206,
+    "degradation": 4.320000000000003,
+    "vibration": 7.494874247461208
+  },
+  {
+    "timestamp": "2026-02-18T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 207,
+    "degradation": 4.320000000000003,
+    "vibration": 7.472879959886498
+  },
+  {
+    "timestamp": "2026-02-18T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 208,
+    "degradation": 4.320000000000003,
+    "vibration": 7.488336331776893
+  },
+  {
+    "timestamp": "2026-02-18T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 209,
+    "degradation": 4.320000000000003,
+    "vibration": 7.466422809055541
+  },
+  {
+    "timestamp": "2026-02-18T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 210,
+    "degradation": 4.440000000000003,
+    "vibration": 7.648225323527768
+  },
+  {
+    "timestamp": "2026-02-18T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 211,
+    "degradation": 4.440000000000003,
+    "vibration": 7.675519552903182
+  },
+  {
+    "timestamp": "2026-02-18T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 212,
+    "degradation": 4.440000000000003,
+    "vibration": 7.669753529313192
+  },
+  {
+    "timestamp": "2026-02-18T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 213,
+    "degradation": 4.440000000000003,
+    "vibration": 7.653075205668804
+  },
+  {
+    "timestamp": "2026-02-18T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 214,
+    "degradation": 4.440000000000003,
+    "vibration": 7.6610763465534895
+  },
+  {
+    "timestamp": "2026-02-18T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 215,
+    "degradation": 4.560000000000003,
+    "vibration": 7.835977302235803
+  },
+  {
+    "timestamp": "2026-02-19T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 216,
+    "degradation": 4.560000000000003,
+    "vibration": 7.830877574731868
+  },
+  {
+    "timestamp": "2026-02-19T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 217,
+    "degradation": 4.560000000000003,
+    "vibration": 7.825240807455487
+  },
+  {
+    "timestamp": "2026-02-19T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 218,
+    "degradation": 4.560000000000003,
+    "vibration": 7.847526670213878
+  },
+  {
+    "timestamp": "2026-02-19T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 219,
+    "degradation": 4.560000000000003,
+    "vibration": 7.8579541966415904
+  },
+  {
+    "timestamp": "2026-02-19T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 220,
+    "degradation": 4.680000000000003,
+    "vibration": 8.011907932459977
+  },
+  {
+    "timestamp": "2026-02-19T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 221,
+    "degradation": 4.680000000000003,
+    "vibration": 8.033277232232418
+  },
+  {
+    "timestamp": "2026-02-19T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 222,
+    "degradation": 4.680000000000003,
+    "vibration": 8.029017246824205
+  },
+  {
+    "timestamp": "2026-02-19T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 223,
+    "degradation": 4.680000000000003,
+    "vibration": 8.018641287896846
+  },
+  {
+    "timestamp": "2026-02-19T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 224,
+    "degradation": 4.680000000000003,
+    "vibration": 8.017012144582075
+  },
+  {
+    "timestamp": "2026-02-19T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 225,
+    "degradation": 4.800000000000003,
+    "vibration": 8.203190914293453
+  },
+  {
+    "timestamp": "2026-02-19T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 226,
+    "degradation": 4.800000000000003,
+    "vibration": 8.19217634646227
+  },
+  {
+    "timestamp": "2026-02-19T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 227,
+    "degradation": 4.800000000000003,
+    "vibration": 8.183957544704619
+  },
+  {
+    "timestamp": "2026-02-19T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 228,
+    "degradation": 4.800000000000003,
+    "vibration": 8.21185322841913
+  },
+  {
+    "timestamp": "2026-02-19T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 229,
+    "degradation": 4.800000000000003,
+    "vibration": 8.180025480143208
+  },
+  {
+    "timestamp": "2026-02-19T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 230,
+    "degradation": 4.9200000000000035,
+    "vibration": 8.361956449660894
+  },
+  {
+    "timestamp": "2026-02-19T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 231,
+    "degradation": 4.9200000000000035,
+    "vibration": 8.377530044852202
+  },
+  {
+    "timestamp": "2026-02-19T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 232,
+    "degradation": 4.9200000000000035,
+    "vibration": 8.389387932530006
+  },
+  {
+    "timestamp": "2026-02-19T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 233,
+    "degradation": 4.9200000000000035,
+    "vibration": 8.384291733980954
+  },
+  {
+    "timestamp": "2026-02-19T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 234,
+    "degradation": 4.9200000000000035,
+    "vibration": 8.368295838860359
+  },
+  {
+    "timestamp": "2026-02-19T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 235,
+    "degradation": 5.040000000000004,
+    "vibration": 8.560175599419905
+  },
+  {
+    "timestamp": "2026-02-19T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 236,
+    "degradation": 5.040000000000004,
+    "vibration": 8.54255111961146
+  },
+  {
+    "timestamp": "2026-02-19T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 237,
+    "degradation": 5.040000000000004,
+    "vibration": 8.56429119817326
+  },
+  {
+    "timestamp": "2026-02-19T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 238,
+    "degradation": 5.040000000000004,
+    "vibration": 8.557276703298095
+  },
+  {
+    "timestamp": "2026-02-19T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 239,
+    "degradation": 5.040000000000004,
+    "vibration": 8.561352876327035
+  },
+  {
+    "timestamp": "2026-02-20T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 240,
+    "degradation": 5.160000000000004,
+    "vibration": 8.75627202179982
+  },
+  {
+    "timestamp": "2026-02-20T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 241,
+    "degradation": 5.160000000000004,
+    "vibration": 8.757492074957295
+  },
+  {
+    "timestamp": "2026-02-20T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 242,
+    "degradation": 5.160000000000004,
+    "vibration": 8.74908542842488
+  },
+  {
+    "timestamp": "2026-02-20T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 243,
+    "degradation": 5.160000000000004,
+    "vibration": 8.748176147004742
+  },
+  {
+    "timestamp": "2026-02-20T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 244,
+    "degradation": 5.160000000000004,
+    "vibration": 8.732535379076692
+  },
+  {
+    "timestamp": "2026-02-20T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 245,
+    "degradation": 5.280000000000004,
+    "vibration": 8.92952062828588
+  },
+  {
+    "timestamp": "2026-02-20T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 246,
+    "degradation": 5.280000000000004,
+    "vibration": 8.918520708068437
+  },
+  {
+    "timestamp": "2026-02-20T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 247,
+    "degradation": 5.280000000000004,
+    "vibration": 8.928993993138326
+  },
+  {
+    "timestamp": "2026-02-20T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 248,
+    "degradation": 5.280000000000004,
+    "vibration": 8.901678573421862
+  },
+  {
+    "timestamp": "2026-02-20T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 249,
+    "degradation": 5.280000000000004,
+    "vibration": 8.900700663553687
+  },
+  {
+    "timestamp": "2026-02-20T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 250,
+    "degradation": 5.400000000000004,
+    "vibration": 9.111460699720123
+  },
+  {
+    "timestamp": "2026-02-20T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 251,
+    "degradation": 5.400000000000004,
+    "vibration": 9.11966054053806
+  },
+  {
+    "timestamp": "2026-02-20T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 252,
+    "degradation": 5.400000000000004,
+    "vibration": 9.110681096218945
+  },
+  {
+    "timestamp": "2026-02-20T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 253,
+    "degradation": 5.400000000000004,
+    "vibration": 9.113855669320154
+  },
+  {
+    "timestamp": "2026-02-20T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 254,
+    "degradation": 5.400000000000004,
+    "vibration": 9.117386220959041
+  },
+  {
+    "timestamp": "2026-02-20T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 255,
+    "degradation": 5.520000000000004,
+    "vibration": 9.29852272276091
+  },
+  {
+    "timestamp": "2026-02-20T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 256,
+    "degradation": 5.520000000000004,
+    "vibration": 9.29560595184527
+  },
+  {
+    "timestamp": "2026-02-20T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 257,
+    "degradation": 5.520000000000004,
+    "vibration": 9.287081644695332
+  },
+  {
+    "timestamp": "2026-02-20T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 258,
+    "degradation": 5.520000000000004,
+    "vibration": 9.27279793075991
+  },
+  {
+    "timestamp": "2026-02-20T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 259,
+    "degradation": 5.520000000000004,
+    "vibration": 9.263153038963578
+  },
+  {
+    "timestamp": "2026-02-20T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 260,
+    "degradation": 5.640000000000004,
+    "vibration": 9.468886378751664
+  },
+  {
+    "timestamp": "2026-02-20T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 261,
+    "degradation": 5.640000000000004,
+    "vibration": 9.46449033643968
+  },
+  {
+    "timestamp": "2026-02-20T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 262,
+    "degradation": 5.640000000000004,
+    "vibration": 9.444870938136438
+  },
+  {
+    "timestamp": "2026-02-20T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 263,
+    "degradation": 5.640000000000004,
+    "vibration": 9.448681661463798
+  },
+  {
+    "timestamp": "2026-02-21T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 264,
+    "degradation": 5.640000000000004,
+    "vibration": 9.443662647812864
+  },
+  {
+    "timestamp": "2026-02-21T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 265,
+    "degradation": 5.760000000000004,
+    "vibration": 9.622704496834256
+  },
+  {
+    "timestamp": "2026-02-21T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 266,
+    "degradation": 5.760000000000004,
+    "vibration": 9.64830132319631
+  },
+  {
+    "timestamp": "2026-02-21T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 267,
+    "degradation": 5.760000000000004,
+    "vibration": 9.645709551870327
+  },
+  {
+    "timestamp": "2026-02-21T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 268,
+    "degradation": 5.760000000000004,
+    "vibration": 9.655205196715551
+  },
+  {
+    "timestamp": "2026-02-21T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 269,
+    "degradation": 5.760000000000004,
+    "vibration": 9.657739764106847
+  },
+  {
+    "timestamp": "2026-02-21T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 270,
+    "degradation": 5.880000000000004,
+    "vibration": 9.806141276797304
+  },
+  {
+    "timestamp": "2026-02-21T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 271,
+    "degradation": 5.880000000000004,
+    "vibration": 9.808842054284023
+  },
+  {
+    "timestamp": "2026-02-21T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 272,
+    "degradation": 5.880000000000004,
+    "vibration": 9.835471101918504
+  },
+  {
+    "timestamp": "2026-02-21T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 273,
+    "degradation": 5.880000000000004,
+    "vibration": 9.815968543057759
+  },
+  {
+    "timestamp": "2026-02-21T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 274,
+    "degradation": 5.880000000000004,
+    "vibration": 9.81642479023998
+  },
+  {
+    "timestamp": "2026-02-21T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 275,
+    "degradation": 6.000000000000004,
+    "vibration": 10.007141361663328
+  },
+  {
+    "timestamp": "2026-02-21T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 276,
+    "degradation": 6.000000000000004,
+    "vibration": 10.012826617822759
+  },
+  {
+    "timestamp": "2026-02-21T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 277,
+    "degradation": 6.000000000000004,
+    "vibration": 10.000175785341643
+  },
+  {
+    "timestamp": "2026-02-21T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 278,
+    "degradation": 6.000000000000004,
+    "vibration": 9.98459133438155
+  },
+  {
+    "timestamp": "2026-02-21T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 279,
+    "degradation": 6.000000000000004,
+    "vibration": 9.98708160087227
+  },
+  {
+    "timestamp": "2026-02-21T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 280,
+    "degradation": 6.1200000000000045,
+    "vibration": 10.196135504540187
+  },
+  {
+    "timestamp": "2026-02-21T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 281,
+    "degradation": 6.1200000000000045,
+    "vibration": 10.195782070348919
+  },
+  {
+    "timestamp": "2026-02-21T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 282,
+    "degradation": 6.1200000000000045,
+    "vibration": 10.162250404676476
+  },
+  {
+    "timestamp": "2026-02-21T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 283,
+    "degradation": 6.1200000000000045,
+    "vibration": 10.165630680435983
+  },
+  {
+    "timestamp": "2026-02-21T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 284,
+    "degradation": 6.1200000000000045,
+    "vibration": 10.178978596201052
+  },
+  {
+    "timestamp": "2026-02-21T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 285,
+    "degradation": 6.240000000000005,
+    "vibration": 10.364949570052639
+  },
+  {
+    "timestamp": "2026-02-21T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 286,
+    "degradation": 6.240000000000005,
+    "vibration": 10.350960269767647
+  },
+  {
+    "timestamp": "2026-02-21T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 287,
+    "degradation": 6.240000000000005,
+    "vibration": 10.35945416764024
+  },
+  {
+    "timestamp": "2026-02-22T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 288,
+    "degradation": 6.240000000000005,
+    "vibration": 10.37593111226341
+  },
+  {
+    "timestamp": "2026-02-22T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 289,
+    "degradation": 6.240000000000005,
+    "vibration": 10.347546781398874
+  },
+  {
+    "timestamp": "2026-02-22T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 290,
+    "degradation": 6.360000000000005,
+    "vibration": 10.550035332748184
+  },
+  {
+    "timestamp": "2026-02-22T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 291,
+    "degradation": 6.360000000000005,
+    "vibration": 10.529315709218595
+  },
+  {
+    "timestamp": "2026-02-22T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 292,
+    "degradation": 6.360000000000005,
+    "vibration": 10.521038361081336
+  },
+  {
+    "timestamp": "2026-02-22T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 293,
+    "degradation": 6.360000000000005,
+    "vibration": 10.521249720584063
+  },
+  {
+    "timestamp": "2026-02-22T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 294,
+    "degradation": 6.360000000000005,
+    "vibration": 10.546640688224128
+  },
+  {
+    "timestamp": "2026-02-22T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 295,
+    "degradation": 6.480000000000005,
+    "vibration": 10.704362478616842
+  },
+  {
+    "timestamp": "2026-02-22T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 296,
+    "degradation": 6.480000000000005,
+    "vibration": 10.711340956205444
+  },
+  {
+    "timestamp": "2026-02-22T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 297,
+    "degradation": 6.480000000000005,
+    "vibration": 10.734280722235862
+  },
+  {
+    "timestamp": "2026-02-22T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 298,
+    "degradation": 6.480000000000005,
+    "vibration": 10.73968115882552
+  },
+  {
+    "timestamp": "2026-02-22T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 299,
+    "degradation": 6.480000000000005,
+    "vibration": 10.73259011327219
+  },
+  {
+    "timestamp": "2026-02-22T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 300,
+    "degradation": 6.600000000000005,
+    "vibration": 10.90973511824969
+  },
+  {
+    "timestamp": "2026-02-22T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 301,
+    "degradation": 6.600000000000005,
+    "vibration": 10.90883386557287
+  },
+  {
+    "timestamp": "2026-02-22T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 302,
+    "degradation": 6.600000000000005,
+    "vibration": 10.888449231954844
+  },
+  {
+    "timestamp": "2026-02-22T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 303,
+    "degradation": 6.600000000000005,
+    "vibration": 10.89642593968038
+  },
+  {
+    "timestamp": "2026-02-22T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 304,
+    "degradation": 6.600000000000005,
+    "vibration": 10.885035739516546
+  },
+  {
+    "timestamp": "2026-02-22T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 305,
+    "degradation": 6.720000000000005,
+    "vibration": 11.090480889078233
+  },
+  {
+    "timestamp": "2026-02-22T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 306,
+    "degradation": 6.720000000000005,
+    "vibration": 11.063869450530454
+  },
+  {
+    "timestamp": "2026-02-22T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 307,
+    "degradation": 6.720000000000005,
+    "vibration": 11.082567998531118
+  },
+  {
+    "timestamp": "2026-02-22T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 308,
+    "degradation": 6.720000000000005,
+    "vibration": 11.079389052466528
+  },
+  {
+    "timestamp": "2026-02-22T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 309,
+    "degradation": 6.720000000000005,
+    "vibration": 11.077029253042587
+  },
+  {
+    "timestamp": "2026-02-22T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 310,
+    "degradation": 6.840000000000005,
+    "vibration": 11.240548297781519
+  },
+  {
+    "timestamp": "2026-02-22T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 311,
+    "degradation": 6.840000000000005,
+    "vibration": 11.245693702191769
+  },
+  {
+    "timestamp": "2026-02-23T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 312,
+    "degradation": 6.840000000000005,
+    "vibration": 11.269847872245462
+  },
+  {
+    "timestamp": "2026-02-23T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 313,
+    "degradation": 6.840000000000005,
+    "vibration": 11.264902900360134
+  },
+  {
+    "timestamp": "2026-02-23T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 314,
+    "degradation": 6.840000000000005,
+    "vibration": 11.250397286450449
+  },
+  {
+    "timestamp": "2026-02-23T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 315,
+    "degradation": 6.960000000000005,
+    "vibration": 11.430366359941171
+  },
+  {
+    "timestamp": "2026-02-23T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 316,
+    "degradation": 6.960000000000005,
+    "vibration": 11.451804559962234
+  },
+  {
+    "timestamp": "2026-02-23T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 317,
+    "degradation": 6.960000000000005,
+    "vibration": 11.441624747137913
+  },
+  {
+    "timestamp": "2026-02-23T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 318,
+    "degradation": 6.960000000000005,
+    "vibration": 11.450059073568145
+  },
+  {
+    "timestamp": "2026-02-23T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 319,
+    "degradation": 6.960000000000005,
+    "vibration": 11.436276787245317
+  },
+  {
+    "timestamp": "2026-02-23T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 320,
+    "degradation": 7.080000000000005,
+    "vibration": 11.63956237071726
+  },
+  {
+    "timestamp": "2026-02-23T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 321,
+    "degradation": 7.080000000000005,
+    "vibration": 11.60743880175981
+  },
+  {
+    "timestamp": "2026-02-23T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 322,
+    "degradation": 7.080000000000005,
+    "vibration": 11.633974750593751
+  },
+  {
+    "timestamp": "2026-02-23T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 323,
+    "degradation": 7.080000000000005,
+    "vibration": 11.6315726165702
+  },
+  {
+    "timestamp": "2026-02-23T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 324,
+    "degradation": 7.080000000000005,
+    "vibration": 11.617171656432275
+  },
+  {
+    "timestamp": "2026-02-23T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 325,
+    "degradation": 7.2000000000000055,
+    "vibration": 11.817519648308867
+  },
+  {
+    "timestamp": "2026-02-23T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 326,
+    "degradation": 7.2000000000000055,
+    "vibration": 11.786895054576823
+  },
+  {
+    "timestamp": "2026-02-23T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 327,
+    "degradation": 7.2000000000000055,
+    "vibration": 11.806323633679618
+  },
+  {
+    "timestamp": "2026-02-23T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 328,
+    "degradation": 7.2000000000000055,
+    "vibration": 11.79351325363222
+  },
+  {
+    "timestamp": "2026-02-23T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 329,
+    "degradation": 7.2000000000000055,
+    "vibration": 11.792454352161773
+  },
+  {
+    "timestamp": "2026-02-23T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 330,
+    "degradation": 7.320000000000006,
+    "vibration": 11.973912401988894
+  },
+  {
+    "timestamp": "2026-02-23T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 331,
+    "degradation": 7.320000000000006,
+    "vibration": 11.970704755088246
+  },
+  {
+    "timestamp": "2026-02-23T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 332,
+    "degradation": 7.320000000000006,
+    "vibration": 11.977201015150277
+  },
+  {
+    "timestamp": "2026-02-23T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 333,
+    "degradation": 7.320000000000006,
+    "vibration": 11.97651962043394
+  },
+  {
+    "timestamp": "2026-02-23T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 334,
+    "degradation": 7.320000000000006,
+    "vibration": 11.999366079878861
+  },
+  {
+    "timestamp": "2026-02-23T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 335,
+    "degradation": 7.440000000000006,
+    "vibration": 12.165383036910427
+  },
+  {
+    "timestamp": "2026-02-24T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 336,
+    "degradation": 7.440000000000006,
+    "vibration": 12.153057460739042
+  },
+  {
+    "timestamp": "2026-02-24T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 337,
+    "degradation": 7.440000000000006,
+    "vibration": 12.16036585916332
+  },
+  {
+    "timestamp": "2026-02-24T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 338,
+    "degradation": 7.440000000000006,
+    "vibration": 12.168373048418141
+  },
+  {
+    "timestamp": "2026-02-24T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 339,
+    "degradation": 7.440000000000006,
+    "vibration": 12.159206146370941
+  },
+  {
+    "timestamp": "2026-02-24T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 340,
+    "degradation": 7.560000000000006,
+    "vibration": 12.329219117051005
+  },
+  {
+    "timestamp": "2026-02-24T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 341,
+    "degradation": 7.560000000000006,
+    "vibration": 12.352791493289772
+  },
+  {
+    "timestamp": "2026-02-24T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 342,
+    "degradation": 7.560000000000006,
+    "vibration": 12.334796716857182
+  },
+  {
+    "timestamp": "2026-02-24T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 343,
+    "degradation": 7.560000000000006,
+    "vibration": 12.341643583548969
+  },
+  {
+    "timestamp": "2026-02-24T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 344,
+    "degradation": 7.560000000000006,
+    "vibration": 12.330717185976466
+  },
+  {
+    "timestamp": "2026-02-24T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 345,
+    "degradation": 7.680000000000006,
+    "vibration": 12.509071814800828
+  },
+  {
+    "timestamp": "2026-02-24T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 346,
+    "degradation": 7.680000000000006,
+    "vibration": 12.521665917735367
+  },
+  {
+    "timestamp": "2026-02-24T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 347,
+    "degradation": 7.680000000000006,
+    "vibration": 12.539386405998169
+  },
+  {
+    "timestamp": "2026-02-24T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 348,
+    "degradation": 7.680000000000006,
+    "vibration": 12.527444520303897
+  },
+  {
+    "timestamp": "2026-02-24T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 349,
+    "degradation": 7.680000000000006,
+    "vibration": 12.52595093111535
+  },
+  {
+    "timestamp": "2026-02-24T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 350,
+    "degradation": 7.800000000000006,
+    "vibration": 12.703659880028239
+  },
+  {
+    "timestamp": "2026-02-24T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 351,
+    "degradation": 7.800000000000006,
+    "vibration": 12.697268897877612
+  },
+  {
+    "timestamp": "2026-02-24T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 352,
+    "degradation": 7.800000000000006,
+    "vibration": 12.69608545749895
+  },
+  {
+    "timestamp": "2026-02-24T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 353,
+    "degradation": 7.800000000000006,
+    "vibration": 12.681053575959004
+  },
+  {
+    "timestamp": "2026-02-24T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 354,
+    "degradation": 7.800000000000006,
+    "vibration": 12.680817924608844
+  },
+  {
+    "timestamp": "2026-02-24T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 355,
+    "degradation": 7.920000000000006,
+    "vibration": 12.869572892708455
+  },
+  {
+    "timestamp": "2026-02-24T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 356,
+    "degradation": 7.920000000000006,
+    "vibration": 12.87522985263643
+  },
+  {
+    "timestamp": "2026-02-24T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 357,
+    "degradation": 7.920000000000006,
+    "vibration": 12.879224430330549
+  },
+  {
+    "timestamp": "2026-02-24T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 358,
+    "degradation": 7.920000000000006,
+    "vibration": 12.89157840876489
+  },
+  {
+    "timestamp": "2026-02-24T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 359,
+    "degradation": 7.920000000000006,
+    "vibration": 12.863190970357495
+  },
+  {
+    "timestamp": "2026-02-25T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 360,
+    "degradation": 8.040000000000006,
+    "vibration": 13.063350156962242
+  },
+  {
+    "timestamp": "2026-02-25T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 361,
+    "degradation": 8.040000000000006,
+    "vibration": 13.066591813241336
+  },
+  {
+    "timestamp": "2026-02-25T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 362,
+    "degradation": 8.040000000000006,
+    "vibration": 13.061550207295545
+  },
+  {
+    "timestamp": "2026-02-25T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 363,
+    "degradation": 8.040000000000006,
+    "vibration": 13.046986420539639
+  },
+  {
+    "timestamp": "2026-02-25T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 364,
+    "degradation": 8.040000000000006,
+    "vibration": 13.069385403945898
+  },
+  {
+    "timestamp": "2026-02-25T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 365,
+    "degradation": 8.160000000000005,
+    "vibration": 13.244359988200229
+  },
+  {
+    "timestamp": "2026-02-25T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 366,
+    "degradation": 8.160000000000005,
+    "vibration": 13.220715327913723
+  },
+  {
+    "timestamp": "2026-02-25T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 367,
+    "degradation": 8.160000000000005,
+    "vibration": 13.232870438918969
+  },
+  {
+    "timestamp": "2026-02-25T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 368,
+    "degradation": 8.160000000000005,
+    "vibration": 13.256848430836712
+  },
+  {
+    "timestamp": "2026-02-25T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 369,
+    "degradation": 8.160000000000005,
+    "vibration": 13.245043480359637
+  },
+  {
+    "timestamp": "2026-02-25T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 370,
+    "degradation": 8.280000000000005,
+    "vibration": 13.410698944956915
+  },
+  {
+    "timestamp": "2026-02-25T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 371,
+    "degradation": 8.280000000000005,
+    "vibration": 13.43908303336286
+  },
+  {
+    "timestamp": "2026-02-25T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 372,
+    "degradation": 8.280000000000005,
+    "vibration": 13.429628169109922
+  },
+  {
+    "timestamp": "2026-02-25T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 373,
+    "degradation": 8.280000000000005,
+    "vibration": 13.406582436643141
+  },
+  {
+    "timestamp": "2026-02-25T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 374,
+    "degradation": 8.280000000000005,
+    "vibration": 13.425242410324767
+  },
+  {
+    "timestamp": "2026-02-25T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 375,
+    "degradation": 8.400000000000004,
+    "vibration": 13.597509679083181
+  },
+  {
+    "timestamp": "2026-02-25T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 376,
+    "degradation": 8.400000000000004,
+    "vibration": 13.619522544604122
+  },
+  {
+    "timestamp": "2026-02-25T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 377,
+    "degradation": 8.400000000000004,
+    "vibration": 13.601151927554357
+  },
+  {
+    "timestamp": "2026-02-25T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 378,
+    "degradation": 8.400000000000004,
+    "vibration": 13.595006202650847
+  },
+  {
+    "timestamp": "2026-02-25T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 379,
+    "degradation": 8.400000000000004,
+    "vibration": 13.608670260120471
+  },
+  {
+    "timestamp": "2026-02-25T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 380,
+    "degradation": 8.520000000000003,
+    "vibration": 13.77641693260859
+  },
+  {
+    "timestamp": "2026-02-25T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 381,
+    "degradation": 8.520000000000003,
+    "vibration": 13.796394194639136
+  },
+  {
+    "timestamp": "2026-02-25T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 382,
+    "degradation": 8.520000000000003,
+    "vibration": 13.785991514557418
+  },
+  {
+    "timestamp": "2026-02-25T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 383,
+    "degradation": 8.520000000000003,
+    "vibration": 13.773007594280452
+  },
+  {
+    "timestamp": "2026-02-26T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 384,
+    "degradation": 8.520000000000003,
+    "vibration": 17.000994134976303
+  },
+  {
+    "timestamp": "2026-02-26T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 385,
+    "degradation": 8.640000000000002,
+    "vibration": 13.973649432207388
+  },
+  {
+    "timestamp": "2026-02-26T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 386,
+    "degradation": 8.640000000000002,
+    "vibration": 13.969466499129476
+  },
+  {
+    "timestamp": "2026-02-26T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 387,
+    "degradation": 8.640000000000002,
+    "vibration": 13.959889395074953
+  },
+  {
+    "timestamp": "2026-02-26T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 388,
+    "degradation": 8.640000000000002,
+    "vibration": 13.970181862360763
+  },
+  {
+    "timestamp": "2026-02-26T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 389,
+    "degradation": 8.640000000000002,
+    "vibration": 13.941899143189751
+  },
+  {
+    "timestamp": "2026-02-26T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 390,
+    "degradation": 8.760000000000002,
+    "vibration": 14.127425368796633
+  },
+  {
+    "timestamp": "2026-02-26T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 391,
+    "degradation": 8.760000000000002,
+    "vibration": 14.149303879081247
+  },
+  {
+    "timestamp": "2026-02-26T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 392,
+    "degradation": 8.760000000000002,
+    "vibration": 14.124265217869086
+  },
+  {
+    "timestamp": "2026-02-26T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 393,
+    "degradation": 8.760000000000002,
+    "vibration": 14.135828813806894
+  },
+  {
+    "timestamp": "2026-02-26T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 394,
+    "degradation": 8.760000000000002,
+    "vibration": 14.153316829451041
+  },
+  {
+    "timestamp": "2026-02-26T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 395,
+    "degradation": 8.88,
+    "vibration": 14.312106978941031
+  },
+  {
+    "timestamp": "2026-02-26T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 396,
+    "degradation": 8.88,
+    "vibration": 14.322016173103144
+  },
+  {
+    "timestamp": "2026-02-26T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 397,
+    "degradation": 8.88,
+    "vibration": 14.33186796406164
+  },
+  {
+    "timestamp": "2026-02-26T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 398,
+    "degradation": 8.88,
+    "vibration": 14.319421125049791
+  },
+  {
+    "timestamp": "2026-02-26T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 399,
+    "degradation": 8.88,
+    "vibration": 14.324831887071088
+  },
+  {
+    "timestamp": "2026-02-26T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 400,
+    "degradation": 9.0,
+    "vibration": 14.513985346480554
+  },
+  {
+    "timestamp": "2026-02-26T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 401,
+    "degradation": 9.0,
+    "vibration": 14.494870380127717
+  },
+  {
+    "timestamp": "2026-02-26T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 402,
+    "degradation": 9.0,
+    "vibration": 19.10718654618174
+  },
+  {
+    "timestamp": "2026-02-26T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 403,
+    "degradation": 9.0,
+    "vibration": 14.515798279637096
+  },
+  {
+    "timestamp": "2026-02-26T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 404,
+    "degradation": 9.0,
+    "vibration": 14.508014159399263
+  },
+  {
+    "timestamp": "2026-02-26T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 405,
+    "degradation": 9.12,
+    "vibration": 14.696710307722439
+  },
+  {
+    "timestamp": "2026-02-26T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 406,
+    "degradation": 9.12,
+    "vibration": 18.692414476766196
+  },
+  {
+    "timestamp": "2026-02-26T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 407,
+    "degradation": 9.12,
+    "vibration": 14.675750503739465
+  },
+  {
+    "timestamp": "2026-02-27T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 408,
+    "degradation": 9.12,
+    "vibration": 14.661095539895177
+  },
+  {
+    "timestamp": "2026-02-27T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 409,
+    "degradation": 9.12,
+    "vibration": 14.66420118992873
+  },
+  {
+    "timestamp": "2026-02-27T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 410,
+    "degradation": 9.239999999999998,
+    "vibration": 14.840877700281958
+  },
+  {
+    "timestamp": "2026-02-27T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 411,
+    "degradation": 9.239999999999998,
+    "vibration": 14.849986837914564
+  },
+  {
+    "timestamp": "2026-02-27T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 412,
+    "degradation": 9.239999999999998,
+    "vibration": 14.867714760487903
+  },
+  {
+    "timestamp": "2026-02-27T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 413,
+    "degradation": 9.239999999999998,
+    "vibration": 14.864064848963165
+  },
+  {
+    "timestamp": "2026-02-27T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 414,
+    "degradation": 9.239999999999998,
+    "vibration": 14.86515401209951
+  },
+  {
+    "timestamp": "2026-02-27T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 415,
+    "degradation": 9.359999999999998,
+    "vibration": 15.038045681238511
+  },
+  {
+    "timestamp": "2026-02-27T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 416,
+    "degradation": 9.359999999999998,
+    "vibration": 15.027132280416652
+  },
+  {
+    "timestamp": "2026-02-27T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 417,
+    "degradation": 9.359999999999998,
+    "vibration": 15.057843890183298
+  },
+  {
+    "timestamp": "2026-02-27T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 418,
+    "degradation": 9.359999999999998,
+    "vibration": 15.057167324099478
+  },
+  {
+    "timestamp": "2026-02-27T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 419,
+    "degradation": 9.359999999999998,
+    "vibration": 15.053091231833635
+  },
+  {
+    "timestamp": "2026-02-27T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 420,
+    "degradation": 9.479999999999997,
+    "vibration": 15.22783298197097
+  },
+  {
+    "timestamp": "2026-02-27T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 421,
+    "degradation": 9.479999999999997,
+    "vibration": 15.239986778934023
+  },
+  {
+    "timestamp": "2026-02-27T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 422,
+    "degradation": 9.479999999999997,
+    "vibration": 15.214797356438192
+  },
+  {
+    "timestamp": "2026-02-27T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 423,
+    "degradation": 9.479999999999997,
+    "vibration": 15.239992682694833
+  },
+  {
+    "timestamp": "2026-02-27T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 424,
+    "degradation": 9.479999999999997,
+    "vibration": 15.217527130636897
+  },
+  {
+    "timestamp": "2026-02-27T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 425,
+    "degradation": 9.599999999999996,
+    "vibration": 15.382699973802495
+  },
+  {
+    "timestamp": "2026-02-27T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 426,
+    "degradation": 9.599999999999996,
+    "vibration": 15.40800183735403
+  },
+  {
+    "timestamp": "2026-02-27T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 427,
+    "degradation": 9.599999999999996,
+    "vibration": 15.394438716953804
+  },
+  {
+    "timestamp": "2026-02-27T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 428,
+    "degradation": 9.599999999999996,
+    "vibration": 15.388305282587709
+  },
+  {
+    "timestamp": "2026-02-27T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 429,
+    "degradation": 9.599999999999996,
+    "vibration": 15.410081152677028
+  },
+  {
+    "timestamp": "2026-02-27T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 430,
+    "degradation": 9.719999999999995,
+    "vibration": 15.5624581107068
+  },
+  {
+    "timestamp": "2026-02-27T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 431,
+    "degradation": 9.719999999999995,
+    "vibration": 15.597876929355877
+  },
+  {
+    "timestamp": "2026-02-28T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 432,
+    "degradation": 9.719999999999995,
+    "vibration": 15.59490506871476
+  },
+  {
+    "timestamp": "2026-02-28T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 433,
+    "degradation": 9.719999999999995,
+    "vibration": 15.596212606062203
+  },
+  {
+    "timestamp": "2026-02-28T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 434,
+    "degradation": 9.719999999999995,
+    "vibration": 15.587921467230126
+  },
+  {
+    "timestamp": "2026-02-28T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 435,
+    "degradation": 9.839999999999995,
+    "vibration": 15.742429974919654
+  },
+  {
+    "timestamp": "2026-02-28T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 436,
+    "degradation": 9.839999999999995,
+    "vibration": 15.758274748828986
+  },
+  {
+    "timestamp": "2026-02-28T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 437,
+    "degradation": 9.839999999999995,
+    "vibration": 15.743755760734636
+  },
+  {
+    "timestamp": "2026-02-28T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 438,
+    "degradation": 9.839999999999995,
+    "vibration": 15.750929877478576
+  },
+  {
+    "timestamp": "2026-02-28T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 439,
+    "degradation": 9.839999999999995,
+    "vibration": 15.771101510818703
+  },
+  {
+    "timestamp": "2026-02-28T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 440,
+    "degradation": 9.959999999999994,
+    "vibration": 15.929174259622005
+  },
+  {
+    "timestamp": "2026-02-28T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 441,
+    "degradation": 9.959999999999994,
+    "vibration": 15.936852330065934
+  },
+  {
+    "timestamp": "2026-02-28T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 442,
+    "degradation": 9.959999999999994,
+    "vibration": 15.94840904764638
+  },
+  {
+    "timestamp": "2026-02-28T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 443,
+    "degradation": 9.959999999999994,
+    "vibration": 15.926776249066586
+  },
+  {
+    "timestamp": "2026-02-28T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 444,
+    "degradation": 9.959999999999994,
+    "vibration": 15.94047858334738
+  },
+  {
+    "timestamp": "2026-02-28T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 445,
+    "degradation": 10.079999999999993,
+    "vibration": 16.119560606084217
+  },
+  {
+    "timestamp": "2026-02-28T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 446,
+    "degradation": 10.079999999999993,
+    "vibration": 16.10248199523919
+  },
+  {
+    "timestamp": "2026-02-28T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 447,
+    "degradation": 10.079999999999993,
+    "vibration": 16.103028491401872
+  },
+  {
+    "timestamp": "2026-02-28T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 448,
+    "degradation": 10.079999999999993,
+    "vibration": 16.12178758237861
+  },
+  {
+    "timestamp": "2026-02-28T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 449,
+    "degradation": 10.079999999999993,
+    "vibration": 16.100972315136115
+  },
+  {
+    "timestamp": "2026-02-28T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 450,
+    "degradation": 10.199999999999992,
+    "vibration": 16.314521032414028
+  },
+  {
+    "timestamp": "2026-02-28T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 451,
+    "degradation": 10.199999999999992,
+    "vibration": 16.288379909441655
+  },
+  {
+    "timestamp": "2026-02-28T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 452,
+    "degradation": 10.199999999999992,
+    "vibration": 16.313076340138558
+  },
+  {
+    "timestamp": "2026-02-28T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 453,
+    "degradation": 10.199999999999992,
+    "vibration": 16.293565916738434
+  },
+  {
+    "timestamp": "2026-02-28T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 454,
+    "degradation": 10.199999999999992,
+    "vibration": 16.29303567896629
+  },
+  {
+    "timestamp": "2026-02-28T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 455,
+    "degradation": 10.319999999999991,
+    "vibration": 16.494740925321423
+  },
+  {
+    "timestamp": "2026-03-01T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 456,
+    "degradation": 10.319999999999991,
+    "vibration": 16.48383746259664
+  },
+  {
+    "timestamp": "2026-03-01T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 457,
+    "degradation": 10.319999999999991,
+    "vibration": 16.49622882311146
+  },
+  {
+    "timestamp": "2026-03-01T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 458,
+    "degradation": 10.319999999999991,
+    "vibration": 16.49044197069563
+  },
+  {
+    "timestamp": "2026-03-01T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 459,
+    "degradation": 10.319999999999991,
+    "vibration": 16.463304025789846
+  },
+  {
+    "timestamp": "2026-03-01T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 460,
+    "degradation": 10.43999999999999,
+    "vibration": 16.65573096483255
+  },
+  {
+    "timestamp": "2026-03-01T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 461,
+    "degradation": 10.43999999999999,
+    "vibration": 16.678912425274824
+  },
+  {
+    "timestamp": "2026-03-01T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 462,
+    "degradation": 10.43999999999999,
+    "vibration": 16.645092765094176
+  },
+  {
+    "timestamp": "2026-03-01T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 463,
+    "degradation": 10.43999999999999,
+    "vibration": 16.67381724881083
+  },
+  {
+    "timestamp": "2026-03-01T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 464,
+    "degradation": 10.43999999999999,
+    "vibration": 16.642313392394126
+  },
+  {
+    "timestamp": "2026-03-01T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 465,
+    "degradation": 10.55999999999999,
+    "vibration": 16.844262927720248
+  },
+  {
+    "timestamp": "2026-03-01T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 466,
+    "degradation": 10.55999999999999,
+    "vibration": 16.843801062962623
+  },
+  {
+    "timestamp": "2026-03-01T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 467,
+    "degradation": 10.55999999999999,
+    "vibration": 16.840255348433146
+  },
+  {
+    "timestamp": "2026-03-01T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 468,
+    "degradation": 10.55999999999999,
+    "vibration": 16.820038521104976
+  },
+  {
+    "timestamp": "2026-03-01T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 469,
+    "degradation": 10.55999999999999,
+    "vibration": 16.852007424744833
+  },
+  {
+    "timestamp": "2026-03-01T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 470,
+    "degradation": 10.679999999999989,
+    "vibration": 17.01053671143553
+  },
+  {
+    "timestamp": "2026-03-01T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 471,
+    "degradation": 10.679999999999989,
+    "vibration": 17.001289670207942
+  },
+  {
+    "timestamp": "2026-03-01T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 472,
+    "degradation": 10.679999999999989,
+    "vibration": 17.031535427827645
+  },
+  {
+    "timestamp": "2026-03-01T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 473,
+    "degradation": 10.679999999999989,
+    "vibration": 17.01540972249302
+  },
+  {
+    "timestamp": "2026-03-01T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 474,
+    "degradation": 10.679999999999989,
+    "vibration": 17.025778378879174
+  },
+  {
+    "timestamp": "2026-03-01T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 475,
+    "degradation": 10.799999999999988,
+    "vibration": 17.214276032771895
+  },
+  {
+    "timestamp": "2026-03-01T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 476,
+    "degradation": 10.799999999999988,
+    "vibration": 17.212477521998988
+  },
+  {
+    "timestamp": "2026-03-01T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 477,
+    "degradation": 10.799999999999988,
+    "vibration": 17.20581672085361
+  },
+  {
+    "timestamp": "2026-03-01T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 478,
+    "degradation": 10.799999999999988,
+    "vibration": 17.20782589714767
+  },
+  {
+    "timestamp": "2026-03-01T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 479,
+    "degradation": 10.799999999999988,
+    "vibration": 17.180698914095586
+  },
+  {
+    "timestamp": "2026-03-02T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 480,
+    "degradation": 10.919999999999987,
+    "vibration": 17.39386605556794
+  },
+  {
+    "timestamp": "2026-03-02T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 481,
+    "degradation": 10.919999999999987,
+    "vibration": 17.37095221997205
+  },
+  {
+    "timestamp": "2026-03-02T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 482,
+    "degradation": 10.919999999999987,
+    "vibration": 17.377003826641428
+  },
+  {
+    "timestamp": "2026-03-02T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 483,
+    "degradation": 10.919999999999987,
+    "vibration": 17.36858398806427
+  },
+  {
+    "timestamp": "2026-03-02T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 484,
+    "degradation": 10.919999999999987,
+    "vibration": 17.364543576822403
+  },
+  {
+    "timestamp": "2026-03-02T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 485,
+    "degradation": 11.039999999999987,
+    "vibration": 17.545153759629237
+  },
+  {
+    "timestamp": "2026-03-02T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 486,
+    "degradation": 11.039999999999987,
+    "vibration": 17.553399973839777
+  },
+  {
+    "timestamp": "2026-03-02T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 487,
+    "degradation": 11.039999999999987,
+    "vibration": 17.54564500327545
+  },
+  {
+    "timestamp": "2026-03-02T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 488,
+    "degradation": 11.039999999999987,
+    "vibration": 17.545952626761725
+  },
+  {
+    "timestamp": "2026-03-02T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 489,
+    "degradation": 11.039999999999987,
+    "vibration": 17.554932459389615
+  },
+  {
+    "timestamp": "2026-03-02T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 490,
+    "degradation": 11.159999999999986,
+    "vibration": 17.722774715893987
+  },
+  {
+    "timestamp": "2026-03-02T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 491,
+    "degradation": 11.159999999999986,
+    "vibration": 17.743632618951086
+  },
+  {
+    "timestamp": "2026-03-02T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 492,
+    "degradation": 11.159999999999986,
+    "vibration": 17.754970109572724
+  },
+  {
+    "timestamp": "2026-03-02T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 493,
+    "degradation": 11.159999999999986,
+    "vibration": 17.743084278691803
+  },
+  {
+    "timestamp": "2026-03-02T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 494,
+    "degradation": 11.159999999999986,
+    "vibration": 17.720232195584
+  },
+  {
+    "timestamp": "2026-03-02T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 495,
+    "degradation": 11.279999999999985,
+    "vibration": 17.900730177011198
+  },
+  {
+    "timestamp": "2026-03-02T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 496,
+    "degradation": 11.279999999999985,
+    "vibration": 17.938031984321086
+  },
+  {
+    "timestamp": "2026-03-02T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 497,
+    "degradation": 11.279999999999985,
+    "vibration": 17.908473826708093
+  },
+  {
+    "timestamp": "2026-03-02T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 498,
+    "degradation": 11.279999999999985,
+    "vibration": 17.92386371469601
+  },
+  {
+    "timestamp": "2026-03-02T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 499,
+    "degradation": 11.279999999999985,
+    "vibration": 17.934940508018865
+  },
+  {
+    "timestamp": "2026-03-02T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 500,
+    "degradation": 11.399999999999984,
+    "vibration": 18.112138745869807
+  },
+  {
+    "timestamp": "2026-03-02T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 501,
+    "degradation": 11.399999999999984,
+    "vibration": 18.11409504440664
+  },
+  {
+    "timestamp": "2026-03-02T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 502,
+    "degradation": 11.399999999999984,
+    "vibration": 18.095443912482366
+  },
+  {
+    "timestamp": "2026-03-02T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 503,
+    "degradation": 11.399999999999984,
+    "vibration": 18.095141362595065
+  },
+  {
+    "timestamp": "2026-03-03T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 504,
+    "degradation": 11.399999999999984,
+    "vibration": 18.0869032466691
+  },
+  {
+    "timestamp": "2026-03-03T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 505,
+    "degradation": 11.519999999999984,
+    "vibration": 18.29703411999264
+  },
+  {
+    "timestamp": "2026-03-03T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 506,
+    "degradation": 11.519999999999984,
+    "vibration": 18.279291686197286
+  },
+  {
+    "timestamp": "2026-03-03T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 507,
+    "degradation": 11.519999999999984,
+    "vibration": 18.262180935661288
+  },
+  {
+    "timestamp": "2026-03-03T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 508,
+    "degradation": 11.519999999999984,
+    "vibration": 18.298507098112868
+  },
+  {
+    "timestamp": "2026-03-03T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 509,
+    "degradation": 11.519999999999984,
+    "vibration": 18.265454048211193
+  },
+  {
+    "timestamp": "2026-03-03T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 510,
+    "degradation": 11.639999999999983,
+    "vibration": 18.443781192003502
+  },
+  {
+    "timestamp": "2026-03-03T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 511,
+    "degradation": 11.639999999999983,
+    "vibration": 18.441019571237437
+  },
+  {
+    "timestamp": "2026-03-03T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 512,
+    "degradation": 11.639999999999983,
+    "vibration": 18.45195245327943
+  },
+  {
+    "timestamp": "2026-03-03T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 513,
+    "degradation": 11.639999999999983,
+    "vibration": 18.464349455053025
+  },
+  {
+    "timestamp": "2026-03-03T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 514,
+    "degradation": 11.639999999999983,
+    "vibration": 18.451441035338185
+  },
+  {
+    "timestamp": "2026-03-03T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 515,
+    "degradation": 11.759999999999982,
+    "vibration": 18.642278474521834
+  },
+  {
+    "timestamp": "2026-03-03T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 516,
+    "degradation": 11.759999999999982,
+    "vibration": 18.655072381204842
+  },
+  {
+    "timestamp": "2026-03-03T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 517,
+    "degradation": 11.759999999999982,
+    "vibration": 18.62584650919208
+  },
+  {
+    "timestamp": "2026-03-03T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 518,
+    "degradation": 11.759999999999982,
+    "vibration": 18.647489288370416
+  },
+  {
+    "timestamp": "2026-03-03T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 519,
+    "degradation": 11.759999999999982,
+    "vibration": 18.65510497746426
+  },
+  {
+    "timestamp": "2026-03-03T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 520,
+    "degradation": 11.879999999999981,
+    "vibration": 18.821807807218782
+  },
+  {
+    "timestamp": "2026-03-03T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 521,
+    "degradation": 11.879999999999981,
+    "vibration": 18.83706908563524
+  },
+  {
+    "timestamp": "2026-03-03T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 522,
+    "degradation": 11.879999999999981,
+    "vibration": 18.815576315763643
+  },
+  {
+    "timestamp": "2026-03-03T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 523,
+    "degradation": 11.879999999999981,
+    "vibration": 18.810665123461835
+  },
+  {
+    "timestamp": "2026-03-03T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 524,
+    "degradation": 11.879999999999981,
+    "vibration": 18.817625527694403
+  },
+  {
+    "timestamp": "2026-03-03T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 525,
+    "degradation": 11.99999999999998,
+    "vibration": 18.985020438067583
+  },
+  {
+    "timestamp": "2026-03-03T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 526,
+    "degradation": 11.99999999999998,
+    "vibration": 18.9965590113971
+  },
+  {
+    "timestamp": "2026-03-03T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 527,
+    "degradation": 11.99999999999998,
+    "vibration": 19.012772489943117
+  },
+  {
+    "timestamp": "2026-03-04T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 528,
+    "degradation": 11.99999999999998,
+    "vibration": 19.003954695135217
+  },
+  {
+    "timestamp": "2026-03-04T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 529,
+    "degradation": 11.99999999999998,
+    "vibration": 19.01335721262874
+  },
+  {
+    "timestamp": "2026-03-04T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 530,
+    "degradation": 12.11999999999998,
+    "vibration": 19.172427341510293
+  },
+  {
+    "timestamp": "2026-03-04T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 531,
+    "degradation": 12.11999999999998,
+    "vibration": 19.16640421018995
+  },
+  {
+    "timestamp": "2026-03-04T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 532,
+    "degradation": 12.11999999999998,
+    "vibration": 19.165998516419467
+  },
+  {
+    "timestamp": "2026-03-04T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 533,
+    "degradation": 12.11999999999998,
+    "vibration": 19.188790977511196
+  },
+  {
+    "timestamp": "2026-03-04T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 534,
+    "degradation": 12.11999999999998,
+    "vibration": 19.165295068234897
+  },
+  {
+    "timestamp": "2026-03-04T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 535,
+    "degradation": 12.239999999999979,
+    "vibration": 19.35306889132219
+  },
+  {
+    "timestamp": "2026-03-04T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 536,
+    "degradation": 12.239999999999979,
+    "vibration": 19.374524634963098
+  },
+  {
+    "timestamp": "2026-03-04T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 537,
+    "degradation": 12.239999999999979,
+    "vibration": 19.34846378547357
+  },
+  {
+    "timestamp": "2026-03-04T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 538,
+    "degradation": 12.239999999999979,
+    "vibration": 19.375422878238176
+  },
+  {
+    "timestamp": "2026-03-04T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 539,
+    "degradation": 12.239999999999979,
+    "vibration": 19.375225594220122
+  },
+  {
+    "timestamp": "2026-03-04T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 540,
+    "degradation": 12.359999999999978,
+    "vibration": 19.52222389787477
+  },
+  {
+    "timestamp": "2026-03-04T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 541,
+    "degradation": 12.359999999999978,
+    "vibration": 19.54488073949535
+  },
+  {
+    "timestamp": "2026-03-04T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 542,
+    "degradation": 12.359999999999978,
+    "vibration": 19.556503113055633
+  },
+  {
+    "timestamp": "2026-03-04T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 543,
+    "degradation": 12.359999999999978,
+    "vibration": 19.557550602130878
+  },
+  {
+    "timestamp": "2026-03-04T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 544,
+    "degradation": 12.359999999999978,
+    "vibration": 19.548461859646967
+  },
+  {
+    "timestamp": "2026-03-04T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 545,
+    "degradation": 12.479999999999977,
+    "vibration": 19.70999948395171
+  },
+  {
+    "timestamp": "2026-03-04T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 546,
+    "degradation": 12.479999999999977,
+    "vibration": 19.717775265275623
+  },
+  {
+    "timestamp": "2026-03-04T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 547,
+    "degradation": 12.479999999999977,
+    "vibration": 19.727980511519245
+  },
+  {
+    "timestamp": "2026-03-04T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 548,
+    "degradation": 12.479999999999977,
+    "vibration": 19.727137049377053
+  },
+  {
+    "timestamp": "2026-03-04T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 549,
+    "degradation": 12.479999999999977,
+    "vibration": 19.70346116477109
+  },
+  {
+    "timestamp": "2026-03-04T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 550,
+    "degradation": 12.599999999999977,
+    "vibration": 19.913969264113376
+  },
+  {
+    "timestamp": "2026-03-04T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 551,
+    "degradation": 12.599999999999977,
+    "vibration": 19.88140650401853
+  },
+  {
+    "timestamp": "2026-03-05T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 552,
+    "degradation": 12.599999999999977,
+    "vibration": 19.88898650165257
+  },
+  {
+    "timestamp": "2026-03-05T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 553,
+    "degradation": 12.599999999999977,
+    "vibration": 19.91078387648382
+  },
+  {
+    "timestamp": "2026-03-05T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 554,
+    "degradation": 12.599999999999977,
+    "vibration": 19.883447803739035
+  },
+  {
+    "timestamp": "2026-03-05T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 555,
+    "degradation": 12.719999999999976,
+    "vibration": 20.07054001121469
+  },
+  {
+    "timestamp": "2026-03-05T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 556,
+    "degradation": 12.719999999999976,
+    "vibration": 20.09480902708257
+  },
+  {
+    "timestamp": "2026-03-05T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 557,
+    "degradation": 12.719999999999976,
+    "vibration": 20.081834085985946
+  },
+  {
+    "timestamp": "2026-03-05T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 558,
+    "degradation": 12.719999999999976,
+    "vibration": 20.080641714996293
+  },
+  {
+    "timestamp": "2026-03-05T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 559,
+    "degradation": 12.719999999999976,
+    "vibration": 20.078269533296858
+  },
+  {
+    "timestamp": "2026-03-05T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 560,
+    "degradation": 12.839999999999975,
+    "vibration": 20.267470561507697
+  },
+  {
+    "timestamp": "2026-03-05T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 561,
+    "degradation": 12.839999999999975,
+    "vibration": 20.259093765962803
+  },
+  {
+    "timestamp": "2026-03-05T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 562,
+    "degradation": 12.839999999999975,
+    "vibration": 20.248952882552526
+  },
+  {
+    "timestamp": "2026-03-05T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 563,
+    "degradation": 12.839999999999975,
+    "vibration": 20.240570068412154
+  },
+  {
+    "timestamp": "2026-03-05T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 564,
+    "degradation": 12.839999999999975,
+    "vibration": 20.27566321039888
+  },
+  {
+    "timestamp": "2026-03-05T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 565,
+    "degradation": 12.959999999999974,
+    "vibration": 20.45737417694786
+  },
+  {
+    "timestamp": "2026-03-05T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 566,
+    "degradation": 12.959999999999974,
+    "vibration": 20.44428239092305
+  },
+  {
+    "timestamp": "2026-03-05T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 567,
+    "degradation": 12.959999999999974,
+    "vibration": 20.44483640957383
+  },
+  {
+    "timestamp": "2026-03-05T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 568,
+    "degradation": 12.959999999999974,
+    "vibration": 20.42930577236251
+  },
+  {
+    "timestamp": "2026-03-05T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 569,
+    "degradation": 12.959999999999974,
+    "vibration": 20.45571167282527
+  },
+  {
+    "timestamp": "2026-03-05T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 570,
+    "degradation": 13.079999999999973,
+    "vibration": 20.610385073962377
+  },
+  {
+    "timestamp": "2026-03-05T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 571,
+    "degradation": 13.079999999999973,
+    "vibration": 20.615215293367413
+  },
+  {
+    "timestamp": "2026-03-05T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 572,
+    "degradation": 13.079999999999973,
+    "vibration": 20.618598478705156
+  },
+  {
+    "timestamp": "2026-03-05T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 573,
+    "degradation": 13.079999999999973,
+    "vibration": 20.633051953186442
+  },
+  {
+    "timestamp": "2026-03-05T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 574,
+    "degradation": 13.079999999999973,
+    "vibration": 20.628062968465144
+  },
+  {
+    "timestamp": "2026-03-05T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 575,
+    "degradation": 13.199999999999973,
+    "vibration": 20.791354343409967
+  },
+  {
+    "timestamp": "2026-03-06T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 576,
+    "degradation": 13.199999999999973,
+    "vibration": 20.79144595058137
+  },
+  {
+    "timestamp": "2026-03-06T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 577,
+    "degradation": 13.199999999999973,
+    "vibration": 20.78075980621266
+  },
+  {
+    "timestamp": "2026-03-06T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 578,
+    "degradation": 13.199999999999973,
+    "vibration": 20.794910866962137
+  },
+  {
+    "timestamp": "2026-03-06T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 579,
+    "degradation": 13.199999999999973,
+    "vibration": 20.79105000687082
+  },
+  {
+    "timestamp": "2026-03-06T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 580,
+    "degradation": 13.319999999999972,
+    "vibration": 20.978143114979986
+  },
+  {
+    "timestamp": "2026-03-06T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 581,
+    "degradation": 13.319999999999972,
+    "vibration": 20.969709963698534
+  },
+  {
+    "timestamp": "2026-03-06T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 582,
+    "degradation": 13.319999999999972,
+    "vibration": 20.965151535903505
+  },
+  {
+    "timestamp": "2026-03-06T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 583,
+    "degradation": 13.319999999999972,
+    "vibration": 20.981584332955354
+  },
+  {
+    "timestamp": "2026-03-06T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 584,
+    "degradation": 13.319999999999972,
+    "vibration": 20.96674260949634
+  },
+  {
+    "timestamp": "2026-03-06T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 585,
+    "degradation": 13.439999999999971,
+    "vibration": 21.15108814347012
+  },
+  {
+    "timestamp": "2026-03-06T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 586,
+    "degradation": 13.439999999999971,
+    "vibration": 21.15396523455917
+  },
+  {
+    "timestamp": "2026-03-06T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 587,
+    "degradation": 13.439999999999971,
+    "vibration": 21.156838904264433
+  },
+  {
+    "timestamp": "2026-03-06T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 588,
+    "degradation": 13.439999999999971,
+    "vibration": 21.140693033974387
+  },
+  {
+    "timestamp": "2026-03-06T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 589,
+    "degradation": 13.439999999999971,
+    "vibration": 21.166772718112227
+  },
+  {
+    "timestamp": "2026-03-06T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 590,
+    "degradation": 13.55999999999997,
+    "vibration": 21.33245866655759
+  },
+  {
+    "timestamp": "2026-03-06T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 591,
+    "degradation": 13.55999999999997,
+    "vibration": 21.347565153754058
+  },
+  {
+    "timestamp": "2026-03-06T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 592,
+    "degradation": 13.55999999999997,
+    "vibration": 21.34104837988365
+  },
+  {
+    "timestamp": "2026-03-06T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 593,
+    "degradation": 13.55999999999997,
+    "vibration": 21.35450862561244
+  },
+  {
+    "timestamp": "2026-03-06T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 594,
+    "degradation": 13.55999999999997,
+    "vibration": 21.33434229364955
+  },
+  {
+    "timestamp": "2026-03-06T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 595,
+    "degradation": 13.67999999999997,
+    "vibration": 21.538522187850074
+  },
+  {
+    "timestamp": "2026-03-06T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 596,
+    "degradation": 13.67999999999997,
+    "vibration": 21.53083252019859
+  },
+  {
+    "timestamp": "2026-03-06T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 597,
+    "degradation": 13.67999999999997,
+    "vibration": 21.538859433369524
+  },
+  {
+    "timestamp": "2026-03-06T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 598,
+    "degradation": 13.67999999999997,
+    "vibration": 21.508321950339433
+  },
+  {
+    "timestamp": "2026-03-06T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 599,
+    "degradation": 13.67999999999997,
+    "vibration": 21.52253465656721
+  },
+  {
+    "timestamp": "2026-03-07T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 600,
+    "degradation": 13.799999999999969,
+    "vibration": 21.69907508890324
+  },
+  {
+    "timestamp": "2026-03-07T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 601,
+    "degradation": 13.799999999999969,
+    "vibration": 21.69604771162775
+  },
+  {
+    "timestamp": "2026-03-07T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 602,
+    "degradation": 13.799999999999969,
+    "vibration": 21.69332030005914
+  },
+  {
+    "timestamp": "2026-03-07T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 603,
+    "degradation": 13.799999999999969,
+    "vibration": 21.712810888227654
+  },
+  {
+    "timestamp": "2026-03-07T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 604,
+    "degradation": 13.799999999999969,
+    "vibration": 21.702573609963075
+  },
+  {
+    "timestamp": "2026-03-07T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 605,
+    "degradation": 13.919999999999968,
+    "vibration": 21.874860272601595
+  },
+  {
+    "timestamp": "2026-03-07T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 606,
+    "degradation": 13.919999999999968,
+    "vibration": 21.866530494149043
+  },
+  {
+    "timestamp": "2026-03-07T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 607,
+    "degradation": 13.919999999999968,
+    "vibration": 21.887351064114636
+  },
+  {
+    "timestamp": "2026-03-07T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 608,
+    "degradation": 13.919999999999968,
+    "vibration": 21.864685448536424
+  },
+  {
+    "timestamp": "2026-03-07T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 609,
+    "degradation": 13.919999999999968,
+    "vibration": 21.880324519656302
+  },
+  {
+    "timestamp": "2026-03-07T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 610,
+    "degradation": 14.039999999999967,
+    "vibration": 22.063770273708215
+  },
+  {
+    "timestamp": "2026-03-07T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 611,
+    "degradation": 14.039999999999967,
+    "vibration": 22.057399504986698
+  },
+  {
+    "timestamp": "2026-03-07T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 612,
+    "degradation": 14.039999999999967,
+    "vibration": 22.046188053906505
+  },
+  {
+    "timestamp": "2026-03-07T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 613,
+    "degradation": 14.039999999999967,
+    "vibration": 22.079771102364987
+  },
+  {
+    "timestamp": "2026-03-07T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 614,
+    "degradation": 14.039999999999967,
+    "vibration": 22.064549593627845
+  },
+  {
+    "timestamp": "2026-03-07T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 615,
+    "degradation": 14.159999999999966,
+    "vibration": 22.255077363968883
+  },
+  {
+    "timestamp": "2026-03-07T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 616,
+    "degradation": 14.159999999999966,
+    "vibration": 22.25951683523357
+  },
+  {
+    "timestamp": "2026-03-07T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 617,
+    "degradation": 14.159999999999966,
+    "vibration": 22.255496920757896
+  },
+  {
+    "timestamp": "2026-03-07T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 618,
+    "degradation": 14.159999999999966,
+    "vibration": 22.22676009480116
+  },
+  {
+    "timestamp": "2026-03-07T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 619,
+    "degradation": 14.159999999999966,
+    "vibration": 22.2431716134653
+  },
+  {
+    "timestamp": "2026-03-07T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 620,
+    "degradation": 14.279999999999966,
+    "vibration": 22.4111392284472
+  },
+  {
+    "timestamp": "2026-03-07T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 621,
+    "degradation": 14.279999999999966,
+    "vibration": 22.430840367351095
+  },
+  {
+    "timestamp": "2026-03-07T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 622,
+    "degradation": 14.279999999999966,
+    "vibration": 22.4041994185158
+  },
+  {
+    "timestamp": "2026-03-07T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 623,
+    "degradation": 14.279999999999966,
+    "vibration": 22.40758123005414
+  },
+  {
+    "timestamp": "2026-03-08T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 624,
+    "degradation": 14.279999999999966,
+    "vibration": 22.432457084045325
+  },
+  {
+    "timestamp": "2026-03-08T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 625,
+    "degradation": 14.399999999999965,
+    "vibration": 22.605668536648796
+  },
+  {
+    "timestamp": "2026-03-08T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 626,
+    "degradation": 14.399999999999965,
+    "vibration": 22.615974585441563
+  },
+  {
+    "timestamp": "2026-03-08T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 627,
+    "degradation": 14.399999999999965,
+    "vibration": 22.611586540105964
+  },
+  {
+    "timestamp": "2026-03-08T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 628,
+    "degradation": 14.399999999999965,
+    "vibration": 22.593594789376745
+  },
+  {
+    "timestamp": "2026-03-08T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 629,
+    "degradation": 14.399999999999965,
+    "vibration": 22.60926243198225
+  },
+  {
+    "timestamp": "2026-03-08T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 630,
+    "degradation": 14.519999999999964,
+    "vibration": 22.771773384879936
+  },
+  {
+    "timestamp": "2026-03-08T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 631,
+    "degradation": 14.519999999999964,
+    "vibration": 22.790142609753012
+  },
+  {
+    "timestamp": "2026-03-08T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 632,
+    "degradation": 14.519999999999964,
+    "vibration": 22.776087214570545
+  },
+  {
+    "timestamp": "2026-03-08T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 633,
+    "degradation": 14.519999999999964,
+    "vibration": 22.77342574864266
+  },
+  {
+    "timestamp": "2026-03-08T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 634,
+    "degradation": 14.519999999999964,
+    "vibration": 22.789743219603256
+  },
+  {
+    "timestamp": "2026-03-08T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 635,
+    "degradation": 14.639999999999963,
+    "vibration": 22.96210677835385
+  },
+  {
+    "timestamp": "2026-03-08T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 636,
+    "degradation": 14.639999999999963,
+    "vibration": 22.960825168986165
+  },
+  {
+    "timestamp": "2026-03-08T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 637,
+    "degradation": 14.639999999999963,
+    "vibration": 22.97860723446955
+  },
+  {
+    "timestamp": "2026-03-08T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 638,
+    "degradation": 14.639999999999963,
+    "vibration": 22.95106953765638
+  },
+  {
+    "timestamp": "2026-03-08T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 639,
+    "degradation": 14.639999999999963,
+    "vibration": 22.95679381491347
+  },
+  {
+    "timestamp": "2026-03-08T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 640,
+    "degradation": 14.759999999999962,
+    "vibration": 23.152568384285953
+  },
+  {
+    "timestamp": "2026-03-08T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 641,
+    "degradation": 14.759999999999962,
+    "vibration": 23.133527931869494
+  },
+  {
+    "timestamp": "2026-03-08T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 642,
+    "degradation": 14.759999999999962,
+    "vibration": 23.15974733878157
+  },
+  {
+    "timestamp": "2026-03-08T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 643,
+    "degradation": 14.759999999999962,
+    "vibration": 23.123256384596303
+  },
+  {
+    "timestamp": "2026-03-08T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 644,
+    "degradation": 14.759999999999962,
+    "vibration": 23.129330566828536
+  },
+  {
+    "timestamp": "2026-03-08T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 645,
+    "degradation": 14.879999999999962,
+    "vibration": 23.337662145057458
+  },
+  {
+    "timestamp": "2026-03-08T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 646,
+    "degradation": 14.879999999999962,
+    "vibration": 23.307244893604352
+  },
+  {
+    "timestamp": "2026-03-08T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 647,
+    "degradation": 14.879999999999962,
+    "vibration": 23.31884351120822
+  },
+  {
+    "timestamp": "2026-03-09T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 648,
+    "degradation": 14.879999999999962,
+    "vibration": 23.300832811346883
+  },
+  {
+    "timestamp": "2026-03-09T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 649,
+    "degradation": 14.879999999999962,
+    "vibration": 23.308103268290008
+  },
+  {
+    "timestamp": "2026-03-09T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 650,
+    "degradation": 14.999999999999961,
+    "vibration": 23.518666531765916
+  },
+  {
+    "timestamp": "2026-03-09T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 651,
+    "degradation": 14.999999999999961,
+    "vibration": 23.489222748887887
+  },
+  {
+    "timestamp": "2026-03-09T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 652,
+    "degradation": 14.999999999999961,
+    "vibration": 23.480902059737616
+  },
+  {
+    "timestamp": "2026-03-09T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 653,
+    "degradation": 14.999999999999961,
+    "vibration": 23.49124333500462
+  },
+  {
+    "timestamp": "2026-03-09T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 654,
+    "degradation": 14.999999999999961,
+    "vibration": 23.49204957863246
+  },
+  {
+    "timestamp": "2026-03-09T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 655,
+    "degradation": 15.11999999999996,
+    "vibration": 23.67537797905069
+  },
+  {
+    "timestamp": "2026-03-09T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 656,
+    "degradation": 15.11999999999996,
+    "vibration": 23.693114548389893
+  },
+  {
+    "timestamp": "2026-03-09T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 657,
+    "degradation": 15.11999999999996,
+    "vibration": 23.682969360451516
+  },
+  {
+    "timestamp": "2026-03-09T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 658,
+    "degradation": 15.11999999999996,
+    "vibration": 23.692243509846374
+  },
+  {
+    "timestamp": "2026-03-09T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 659,
+    "degradation": 15.11999999999996,
+    "vibration": 23.68867698235687
+  },
+  {
+    "timestamp": "2026-03-09T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 660,
+    "degradation": 15.23999999999996,
+    "vibration": 23.87831374470886
+  },
+  {
+    "timestamp": "2026-03-09T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 661,
+    "degradation": 15.23999999999996,
+    "vibration": 23.876374625207156
+  },
+  {
+    "timestamp": "2026-03-09T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 662,
+    "degradation": 15.23999999999996,
+    "vibration": 23.86391058207052
+  },
+  {
+    "timestamp": "2026-03-09T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 663,
+    "degradation": 15.23999999999996,
+    "vibration": 23.86225443637126
+  },
+  {
+    "timestamp": "2026-03-09T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 664,
+    "degradation": 15.23999999999996,
+    "vibration": 23.857625188743544
+  },
+  {
+    "timestamp": "2026-03-09T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 665,
+    "degradation": 15.359999999999959,
+    "vibration": 24.042924691876056
+  },
+  {
+    "timestamp": "2026-03-09T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 666,
+    "degradation": 15.359999999999959,
+    "vibration": 24.020351334286772
+  },
+  {
+    "timestamp": "2026-03-09T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 667,
+    "degradation": 15.359999999999959,
+    "vibration": 24.042895679097043
+  },
+  {
+    "timestamp": "2026-03-09T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 668,
+    "degradation": 15.359999999999959,
+    "vibration": 24.023357975466027
+  },
+  {
+    "timestamp": "2026-03-09T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 669,
+    "degradation": 15.359999999999959,
+    "vibration": 24.055186444772154
+  },
+  {
+    "timestamp": "2026-03-09T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 670,
+    "degradation": 15.479999999999958,
+    "vibration": 24.220494533827114
+  },
+  {
+    "timestamp": "2026-03-09T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 671,
+    "degradation": 15.479999999999958,
+    "vibration": 24.235506999978814
+  },
+  {
+    "timestamp": "2026-03-10T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 672,
+    "degradation": 15.479999999999958,
+    "vibration": 24.202588474907326
+  },
+  {
+    "timestamp": "2026-03-10T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 673,
+    "degradation": 15.479999999999958,
+    "vibration": 24.20229820574112
+  },
+  {
+    "timestamp": "2026-03-10T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 674,
+    "degradation": 15.479999999999958,
+    "vibration": 24.231108858393434
+  },
+  {
+    "timestamp": "2026-03-10T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 675,
+    "degradation": 15.599999999999957,
+    "vibration": 24.40040686779029
+  },
+  {
+    "timestamp": "2026-03-10T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 676,
+    "degradation": 15.599999999999957,
+    "vibration": 24.39337220315282
+  },
+  {
+    "timestamp": "2026-03-10T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 677,
+    "degradation": 15.599999999999957,
+    "vibration": 24.395795078467337
+  },
+  {
+    "timestamp": "2026-03-10T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 678,
+    "degradation": 15.599999999999957,
+    "vibration": 24.406152497050538
+  },
+  {
+    "timestamp": "2026-03-10T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 679,
+    "degradation": 15.599999999999957,
+    "vibration": 24.394072628335824
+  },
+  {
+    "timestamp": "2026-03-10T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 680,
+    "degradation": 15.719999999999956,
+    "vibration": 24.594260416154096
+  },
+  {
+    "timestamp": "2026-03-10T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 681,
+    "degradation": 15.719999999999956,
+    "vibration": 24.56300227271962
+  },
+  {
+    "timestamp": "2026-03-10T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 682,
+    "degradation": 15.719999999999956,
+    "vibration": 24.58665662244582
+  },
+  {
+    "timestamp": "2026-03-10T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 683,
+    "degradation": 15.719999999999956,
+    "vibration": 24.565299644582474
+  },
+  {
+    "timestamp": "2026-03-10T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 684,
+    "degradation": 15.719999999999956,
+    "vibration": 24.589843569594677
+  },
+  {
+    "timestamp": "2026-03-10T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 685,
+    "degradation": 15.839999999999955,
+    "vibration": 24.74886762850698
+  },
+  {
+    "timestamp": "2026-03-10T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 686,
+    "degradation": 15.839999999999955,
+    "vibration": 24.773299184597214
+  },
+  {
+    "timestamp": "2026-03-10T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 687,
+    "degradation": 15.839999999999955,
+    "vibration": 24.77022758156419
+  },
+  {
+    "timestamp": "2026-03-10T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 688,
+    "degradation": 15.839999999999955,
+    "vibration": 24.748130665098376
+  },
+  {
+    "timestamp": "2026-03-10T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 689,
+    "degradation": 15.839999999999955,
+    "vibration": 24.77954431305198
+  },
+  {
+    "timestamp": "2026-03-10T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 690,
+    "degradation": 15.959999999999955,
+    "vibration": 24.932940217222615
+  },
+  {
+    "timestamp": "2026-03-10T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 691,
+    "degradation": 15.959999999999955,
+    "vibration": 29.43340253671276
+  },
+  {
+    "timestamp": "2026-03-10T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 692,
+    "degradation": 15.959999999999955,
+    "vibration": 24.935528940391603
+  },
+  {
+    "timestamp": "2026-03-10T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 693,
+    "degradation": 15.959999999999955,
+    "vibration": 24.946288206967143
+  },
+  {
+    "timestamp": "2026-03-10T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 694,
+    "degradation": 15.959999999999955,
+    "vibration": 24.932191128582083
+  },
+  {
+    "timestamp": "2026-03-10T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 695,
+    "degradation": 16.079999999999956,
+    "vibration": 25.1382534754563
+  },
+  {
+    "timestamp": "2026-03-11T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 696,
+    "degradation": 16.079999999999956,
+    "vibration": 25.10179448291055
+  },
+  {
+    "timestamp": "2026-03-11T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 697,
+    "degradation": 16.079999999999956,
+    "vibration": 25.11545150145319
+  },
+  {
+    "timestamp": "2026-03-11T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 698,
+    "degradation": 16.079999999999956,
+    "vibration": 25.10239208347556
+  },
+  {
+    "timestamp": "2026-03-11T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 699,
+    "degradation": 16.079999999999956,
+    "vibration": 25.139865978003137
+  },
+  {
+    "timestamp": "2026-03-11T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 700,
+    "degradation": 16.199999999999957,
+    "vibration": 25.30692810340639
+  },
+  {
+    "timestamp": "2026-03-11T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 701,
+    "degradation": 16.199999999999957,
+    "vibration": 25.28325756583548
+  },
+  {
+    "timestamp": "2026-03-11T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 702,
+    "degradation": 16.199999999999957,
+    "vibration": 25.316963770440655
+  },
+  {
+    "timestamp": "2026-03-11T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 703,
+    "degradation": 16.199999999999957,
+    "vibration": 25.290949080453125
+  },
+  {
+    "timestamp": "2026-03-11T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 704,
+    "degradation": 16.199999999999957,
+    "vibration": 25.296122791948598
+  },
+  {
+    "timestamp": "2026-03-11T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 705,
+    "degradation": 16.319999999999958,
+    "vibration": 25.484085346392657
+  },
+  {
+    "timestamp": "2026-03-11T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 706,
+    "degradation": 16.319999999999958,
+    "vibration": 25.476965844467987
+  },
+  {
+    "timestamp": "2026-03-11T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 707,
+    "degradation": 16.319999999999958,
+    "vibration": 25.46809797676068
+  },
+  {
+    "timestamp": "2026-03-11T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 708,
+    "degradation": 16.319999999999958,
+    "vibration": 25.469356453904602
+  },
+  {
+    "timestamp": "2026-03-11T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 709,
+    "degradation": 16.319999999999958,
+    "vibration": 25.486454243488794
+  },
+  {
+    "timestamp": "2026-03-11T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 710,
+    "degradation": 16.43999999999996,
+    "vibration": 25.67588343417055
+  },
+  {
+    "timestamp": "2026-03-11T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 711,
+    "degradation": 16.43999999999996,
+    "vibration": 25.679918944806097
+  },
+  {
+    "timestamp": "2026-03-11T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 712,
+    "degradation": 16.43999999999996,
+    "vibration": 25.67397665685896
+  },
+  {
+    "timestamp": "2026-03-11T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 713,
+    "degradation": 16.43999999999996,
+    "vibration": 25.658767649233233
+  },
+  {
+    "timestamp": "2026-03-11T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 714,
+    "degradation": 16.43999999999996,
+    "vibration": 25.65635558630559
+  },
+  {
+    "timestamp": "2026-03-11T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 715,
+    "degradation": 16.55999999999996,
+    "vibration": 25.842678071624878
+  },
+  {
+    "timestamp": "2026-03-11T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 716,
+    "degradation": 16.55999999999996,
+    "vibration": 25.841637871061778
+  },
+  {
+    "timestamp": "2026-03-11T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 717,
+    "degradation": 16.55999999999996,
+    "vibration": 25.848572678392113
+  },
+  {
+    "timestamp": "2026-03-11T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 718,
+    "degradation": 16.55999999999996,
+    "vibration": 25.849129345712342
+  },
+  {
+    "timestamp": "2026-03-11T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 719,
+    "degradation": 16.55999999999996,
+    "vibration": 25.846387532947574
+  },
+  {
+    "timestamp": "2026-03-12T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 720,
+    "degradation": 16.67999999999996,
+    "vibration": 26.022446559561512
+  },
+  {
+    "timestamp": "2026-03-12T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 721,
+    "degradation": 16.67999999999996,
+    "vibration": 26.00078257297451
+  },
+  {
+    "timestamp": "2026-03-12T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 722,
+    "degradation": 16.67999999999996,
+    "vibration": 26.02948434110676
+  },
+  {
+    "timestamp": "2026-03-12T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 723,
+    "degradation": 16.67999999999996,
+    "vibration": 26.00488214684492
+  },
+  {
+    "timestamp": "2026-03-12T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 724,
+    "degradation": 16.67999999999996,
+    "vibration": 26.019971291519568
+  },
+  {
+    "timestamp": "2026-03-12T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 725,
+    "degradation": 16.79999999999996,
+    "vibration": 26.219874964010817
+  },
+  {
+    "timestamp": "2026-03-12T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 726,
+    "degradation": 16.79999999999996,
+    "vibration": 26.197201893342406
+  },
+  {
+    "timestamp": "2026-03-12T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 727,
+    "degradation": 16.79999999999996,
+    "vibration": 26.19870471633237
+  },
+  {
+    "timestamp": "2026-03-12T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 728,
+    "degradation": 16.79999999999996,
+    "vibration": 26.20169591881161
+  },
+  {
+    "timestamp": "2026-03-12T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 729,
+    "degradation": 16.79999999999996,
+    "vibration": 26.204175277968695
+  },
+  {
+    "timestamp": "2026-03-12T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 730,
+    "degradation": 16.919999999999963,
+    "vibration": 26.374843418640978
+  },
+  {
+    "timestamp": "2026-03-12T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 731,
+    "degradation": 16.919999999999963,
+    "vibration": 26.37635960443009
+  },
+  {
+    "timestamp": "2026-03-12T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 732,
+    "degradation": 16.919999999999963,
+    "vibration": 26.370989348353024
+  },
+  {
+    "timestamp": "2026-03-12T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 733,
+    "degradation": 16.919999999999963,
+    "vibration": 26.375158022535615
+  },
+  {
+    "timestamp": "2026-03-12T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 734,
+    "degradation": 16.919999999999963,
+    "vibration": 26.36166516176787
+  },
+  {
+    "timestamp": "2026-03-12T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 735,
+    "degradation": 17.039999999999964,
+    "vibration": 26.578557250935457
+  },
+  {
+    "timestamp": "2026-03-12T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 736,
+    "degradation": 17.039999999999964,
+    "vibration": 26.554451437636256
+  },
+  {
+    "timestamp": "2026-03-12T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 737,
+    "degradation": 17.039999999999964,
+    "vibration": 26.542587959961846
+  },
+  {
+    "timestamp": "2026-03-12T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 738,
+    "degradation": 17.039999999999964,
+    "vibration": 26.543769171151236
+  },
+  {
+    "timestamp": "2026-03-12T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 739,
+    "degradation": 17.039999999999964,
+    "vibration": 26.550608463281797
+  },
+  {
+    "timestamp": "2026-03-12T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 740,
+    "degradation": 17.159999999999965,
+    "vibration": 26.7253655665033
+  },
+  {
+    "timestamp": "2026-03-12T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 741,
+    "degradation": 17.159999999999965,
+    "vibration": 26.739842946451773
+  },
+  {
+    "timestamp": "2026-03-12T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 742,
+    "degradation": 17.159999999999965,
+    "vibration": 26.752660338148004
+  },
+  {
+    "timestamp": "2026-03-12T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 743,
+    "degradation": 17.159999999999965,
+    "vibration": 26.750280863090158
+  },
+  {
+    "timestamp": "2026-03-13T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 744,
+    "degradation": 17.159999999999965,
+    "vibration": 26.756566988237463
+  },
+  {
+    "timestamp": "2026-03-13T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 745,
+    "degradation": 17.279999999999966,
+    "vibration": 26.9257303131004
+  },
+  {
+    "timestamp": "2026-03-13T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 746,
+    "degradation": 17.279999999999966,
+    "vibration": 26.926650871276593
+  },
+  {
+    "timestamp": "2026-03-13T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 747,
+    "degradation": 17.279999999999966,
+    "vibration": 26.928791562948877
+  },
+  {
+    "timestamp": "2026-03-13T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 748,
+    "degradation": 17.279999999999966,
+    "vibration": 26.912359209004382
+  },
+  {
+    "timestamp": "2026-03-13T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 749,
+    "degradation": 17.279999999999966,
+    "vibration": 26.931001741370913
+  },
+  {
+    "timestamp": "2026-03-13T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 750,
+    "degradation": 17.399999999999967,
+    "vibration": 27.0909337364953
+  },
+  {
+    "timestamp": "2026-03-13T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 751,
+    "degradation": 17.399999999999967,
+    "vibration": 29.66115651094625
+  },
+  {
+    "timestamp": "2026-03-13T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 752,
+    "degradation": 17.399999999999967,
+    "vibration": 27.10098163058733
+  },
+  {
+    "timestamp": "2026-03-13T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 753,
+    "degradation": 17.399999999999967,
+    "vibration": 27.119935680561113
+  },
+  {
+    "timestamp": "2026-03-13T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 754,
+    "degradation": 17.399999999999967,
+    "vibration": 27.117533422237663
+  },
+  {
+    "timestamp": "2026-03-13T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 755,
+    "degradation": 17.519999999999968,
+    "vibration": 27.282697716628814
+  },
+  {
+    "timestamp": "2026-03-13T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 756,
+    "degradation": 17.519999999999968,
+    "vibration": 27.263473496664606
+  },
+  {
+    "timestamp": "2026-03-13T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 757,
+    "degradation": 17.519999999999968,
+    "vibration": 27.26007490245707
+  },
+  {
+    "timestamp": "2026-03-13T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 758,
+    "degradation": 17.519999999999968,
+    "vibration": 27.26017498452893
+  },
+  {
+    "timestamp": "2026-03-13T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 759,
+    "degradation": 17.519999999999968,
+    "vibration": 27.26052107486574
+  },
+  {
+    "timestamp": "2026-03-13T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 760,
+    "degradation": 17.63999999999997,
+    "vibration": 27.452446759847938
+  },
+  {
+    "timestamp": "2026-03-13T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 761,
+    "degradation": 17.63999999999997,
+    "vibration": 27.478991687592057
+  },
+  {
+    "timestamp": "2026-03-13T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 762,
+    "degradation": 17.63999999999997,
+    "vibration": 27.450787910325488
+  },
+  {
+    "timestamp": "2026-03-13T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 763,
+    "degradation": 17.63999999999997,
+    "vibration": 27.471486550098017
+  },
+  {
+    "timestamp": "2026-03-13T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 764,
+    "degradation": 17.63999999999997,
+    "vibration": 27.444878608327528
+  },
+  {
+    "timestamp": "2026-03-13T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 765,
+    "degradation": 17.75999999999997,
+    "vibration": 27.65059003429108
+  },
+  {
+    "timestamp": "2026-03-13T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 766,
+    "degradation": 17.75999999999997,
+    "vibration": 27.657932476141582
+  },
+  {
+    "timestamp": "2026-03-13T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 767,
+    "degradation": 17.75999999999997,
+    "vibration": 27.645551937966747
+  },
+  {
+    "timestamp": "2026-03-14T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 768,
+    "degradation": 17.75999999999997,
+    "vibration": 27.652768837190127
+  },
+  {
+    "timestamp": "2026-03-14T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 769,
+    "degradation": 17.75999999999997,
+    "vibration": 27.6422480991536
+  },
+  {
+    "timestamp": "2026-03-14T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 770,
+    "degradation": 17.87999999999997,
+    "vibration": 27.82267518515262
+  },
+  {
+    "timestamp": "2026-03-14T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 771,
+    "degradation": 17.87999999999997,
+    "vibration": 27.829298813306252
+  },
+  {
+    "timestamp": "2026-03-14T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 772,
+    "degradation": 17.87999999999997,
+    "vibration": 27.800657679815917
+  },
+  {
+    "timestamp": "2026-03-14T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 773,
+    "degradation": 17.87999999999997,
+    "vibration": 27.837948625761257
+  },
+  {
+    "timestamp": "2026-03-14T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 774,
+    "degradation": 17.87999999999997,
+    "vibration": 27.80928354726751
+  },
+  {
+    "timestamp": "2026-03-14T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 775,
+    "degradation": 17.99999999999997,
+    "vibration": 28.000868580308136
+  },
+  {
+    "timestamp": "2026-03-14T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 776,
+    "degradation": 17.99999999999997,
+    "vibration": 28.00877185574217
+  },
+  {
+    "timestamp": "2026-03-14T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 777,
+    "degradation": 17.99999999999997,
+    "vibration": 27.99880999011427
+  },
+  {
+    "timestamp": "2026-03-14T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 778,
+    "degradation": 17.99999999999997,
+    "vibration": 28.000632124377347
+  },
+  {
+    "timestamp": "2026-03-14T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 779,
+    "degradation": 17.99999999999997,
+    "vibration": 27.982797544831676
+  },
+  {
+    "timestamp": "2026-03-14T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 780,
+    "degradation": 18.119999999999973,
+    "vibration": 28.195047742160117
+  },
+  {
+    "timestamp": "2026-03-14T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 781,
+    "degradation": 18.119999999999973,
+    "vibration": 28.19326345890335
+  },
+  {
+    "timestamp": "2026-03-14T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 782,
+    "degradation": 18.119999999999973,
+    "vibration": 28.173348790853655
+  },
+  {
+    "timestamp": "2026-03-14T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 783,
+    "degradation": 18.119999999999973,
+    "vibration": 28.166616297638992
+  },
+  {
+    "timestamp": "2026-03-14T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 784,
+    "degradation": 18.119999999999973,
+    "vibration": 28.192529174278867
+  },
+  {
+    "timestamp": "2026-03-14T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 785,
+    "degradation": 18.239999999999974,
+    "vibration": 28.352692790790506
+  },
+  {
+    "timestamp": "2026-03-14T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 786,
+    "degradation": 18.239999999999974,
+    "vibration": 28.361401358435362
+  },
+  {
+    "timestamp": "2026-03-14T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 787,
+    "degradation": 18.239999999999974,
+    "vibration": 28.363991908555306
+  },
+  {
+    "timestamp": "2026-03-14T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 788,
+    "degradation": 18.239999999999974,
+    "vibration": 28.347437734548848
+  },
+  {
+    "timestamp": "2026-03-14T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 789,
+    "degradation": 18.239999999999974,
+    "vibration": 28.347455562507005
+  },
+  {
+    "timestamp": "2026-03-14T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 790,
+    "degradation": 18.359999999999975,
+    "vibration": 28.529726125692047
+  },
+  {
+    "timestamp": "2026-03-14T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 791,
+    "degradation": 18.359999999999975,
+    "vibration": 28.53413343087279
+  },
+  {
+    "timestamp": "2026-03-15T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 792,
+    "degradation": 18.359999999999975,
+    "vibration": 28.550851774121853
+  },
+  {
+    "timestamp": "2026-03-15T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 793,
+    "degradation": 18.359999999999975,
+    "vibration": 28.532858682997723
+  },
+  {
+    "timestamp": "2026-03-15T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 794,
+    "degradation": 18.359999999999975,
+    "vibration": 28.531370536133824
+  },
+  {
+    "timestamp": "2026-03-15T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 795,
+    "degradation": 18.479999999999976,
+    "vibration": 28.7189986544883
+  },
+  {
+    "timestamp": "2026-03-15T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 796,
+    "degradation": 18.479999999999976,
+    "vibration": 28.73983610017627
+  },
+  {
+    "timestamp": "2026-03-15T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 797,
+    "degradation": 18.479999999999976,
+    "vibration": 28.719578207834594
+  },
+  {
+    "timestamp": "2026-03-15T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 798,
+    "degradation": 18.479999999999976,
+    "vibration": 28.720037409243904
+  },
+  {
+    "timestamp": "2026-03-15T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 799,
+    "degradation": 18.479999999999976,
+    "vibration": 28.71646585390517
+  },
+  {
+    "timestamp": "2026-03-15T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 800,
+    "degradation": 18.599999999999977,
+    "vibration": 28.90738162829393
+  },
+  {
+    "timestamp": "2026-03-15T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 801,
+    "degradation": 18.599999999999977,
+    "vibration": 33.66500495030602
+  },
+  {
+    "timestamp": "2026-03-15T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 802,
+    "degradation": 18.599999999999977,
+    "vibration": 28.908316756243526
+  },
+  {
+    "timestamp": "2026-03-15T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 803,
+    "degradation": 18.599999999999977,
+    "vibration": 28.915579997496682
+  },
+  {
+    "timestamp": "2026-03-15T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 804,
+    "degradation": 18.599999999999977,
+    "vibration": 28.89097961554887
+  },
+  {
+    "timestamp": "2026-03-15T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 805,
+    "degradation": 18.719999999999978,
+    "vibration": 29.08591920976505
+  },
+  {
+    "timestamp": "2026-03-15T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 806,
+    "degradation": 18.719999999999978,
+    "vibration": 29.077712480018086
+  },
+  {
+    "timestamp": "2026-03-15T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 807,
+    "degradation": 18.719999999999978,
+    "vibration": 29.079356087295206
+  },
+  {
+    "timestamp": "2026-03-15T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 808,
+    "degradation": 18.719999999999978,
+    "vibration": 29.06818318597201
+  },
+  {
+    "timestamp": "2026-03-15T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 809,
+    "degradation": 18.719999999999978,
+    "vibration": 29.09063557196691
+  },
+  {
+    "timestamp": "2026-03-15T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 810,
+    "degradation": 18.83999999999998,
+    "vibration": 29.266934845657705
+  },
+  {
+    "timestamp": "2026-03-15T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 811,
+    "degradation": 18.83999999999998,
+    "vibration": 29.256574691889227
+  },
+  {
+    "timestamp": "2026-03-15T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 812,
+    "degradation": 18.83999999999998,
+    "vibration": 29.252183292965405
+  },
+  {
+    "timestamp": "2026-03-15T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 813,
+    "degradation": 18.83999999999998,
+    "vibration": 29.26228807844339
+  },
+  {
+    "timestamp": "2026-03-15T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 814,
+    "degradation": 18.83999999999998,
+    "vibration": 29.245255072865444
+  },
+  {
+    "timestamp": "2026-03-15T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 815,
+    "degradation": 18.95999999999998,
+    "vibration": 29.45286790160287
+  },
+  {
+    "timestamp": "2026-03-16T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 816,
+    "degradation": 18.95999999999998,
+    "vibration": 29.445744319076976
+  },
+  {
+    "timestamp": "2026-03-16T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 817,
+    "degradation": 18.95999999999998,
+    "vibration": 29.43999087012484
+  },
+  {
+    "timestamp": "2026-03-16T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 818,
+    "degradation": 18.95999999999998,
+    "vibration": 29.44090947920577
+  },
+  {
+    "timestamp": "2026-03-16T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 819,
+    "degradation": 18.95999999999998,
+    "vibration": 29.43730921384284
+  },
+  {
+    "timestamp": "2026-03-16T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 820,
+    "degradation": 19.07999999999998,
+    "vibration": 29.631517862914613
+  },
+  {
+    "timestamp": "2026-03-16T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 821,
+    "degradation": 19.07999999999998,
+    "vibration": 29.62223841160018
+  },
+  {
+    "timestamp": "2026-03-16T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 822,
+    "degradation": 19.07999999999998,
+    "vibration": 29.623830000515603
+  },
+  {
+    "timestamp": "2026-03-16T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 823,
+    "degradation": 19.07999999999998,
+    "vibration": 29.633415167152272
+  },
+  {
+    "timestamp": "2026-03-16T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 824,
+    "degradation": 19.07999999999998,
+    "vibration": 32.85962513922569
+  },
+  {
+    "timestamp": "2026-03-16T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 825,
+    "degradation": 19.19999999999998,
+    "vibration": 29.799197960655697
+  },
+  {
+    "timestamp": "2026-03-16T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 826,
+    "degradation": 19.19999999999998,
+    "vibration": 29.812402789789815
+  },
+  {
+    "timestamp": "2026-03-16T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 827,
+    "degradation": 19.19999999999998,
+    "vibration": 29.804146866373188
+  },
+  {
+    "timestamp": "2026-03-16T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 828,
+    "degradation": 19.19999999999998,
+    "vibration": 29.802211193836822
+  },
+  {
+    "timestamp": "2026-03-16T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 829,
+    "degradation": 19.19999999999998,
+    "vibration": 29.815834675913543
+  },
+  {
+    "timestamp": "2026-03-16T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 830,
+    "degradation": 19.319999999999983,
+    "vibration": 29.983551246796573
+  },
+  {
+    "timestamp": "2026-03-16T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 831,
+    "degradation": 19.319999999999983,
+    "vibration": 29.9660461935158
+  },
+  {
+    "timestamp": "2026-03-16T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 832,
+    "degradation": 19.319999999999983,
+    "vibration": 29.97130655055815
+  },
+  {
+    "timestamp": "2026-03-16T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 833,
+    "degradation": 19.319999999999983,
+    "vibration": 29.995935668899183
+  },
+  {
+    "timestamp": "2026-03-16T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 834,
+    "degradation": 19.319999999999983,
+    "vibration": 29.982508850776572
+  },
+  {
+    "timestamp": "2026-03-16T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 835,
+    "degradation": 19.439999999999984,
+    "vibration": 30.160588072796237
+  },
+  {
+    "timestamp": "2026-03-16T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 836,
+    "degradation": 19.439999999999984,
+    "vibration": 30.17869086908308
+  },
+  {
+    "timestamp": "2026-03-16T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 837,
+    "degradation": 19.439999999999984,
+    "vibration": 30.15868675880884
+  },
+  {
+    "timestamp": "2026-03-16T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 838,
+    "degradation": 19.439999999999984,
+    "vibration": 30.164174156341215
+  },
+  {
+    "timestamp": "2026-03-16T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 839,
+    "degradation": 19.439999999999984,
+    "vibration": 30.142702603374442
+  },
+  {
+    "timestamp": "2026-03-17T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 840,
+    "degradation": 19.559999999999985,
+    "vibration": 30.325144599873354
+  },
+  {
+    "timestamp": "2026-03-17T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 841,
+    "degradation": 19.559999999999985,
+    "vibration": 30.323672030142795
+  },
+  {
+    "timestamp": "2026-03-17T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 842,
+    "degradation": 19.559999999999985,
+    "vibration": 30.358941988755245
+  },
+  {
+    "timestamp": "2026-03-17T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 843,
+    "degradation": 19.559999999999985,
+    "vibration": 30.358593176398013
+  },
+  {
+    "timestamp": "2026-03-17T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 844,
+    "degradation": 19.559999999999985,
+    "vibration": 30.347239131587738
+  },
+  {
+    "timestamp": "2026-03-17T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 845,
+    "degradation": 19.679999999999986,
+    "vibration": 30.511336604861306
+  },
+  {
+    "timestamp": "2026-03-17T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 846,
+    "degradation": 19.679999999999986,
+    "vibration": 30.514627119340535
+  },
+  {
+    "timestamp": "2026-03-17T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 847,
+    "degradation": 19.679999999999986,
+    "vibration": 30.500838541186564
+  },
+  {
+    "timestamp": "2026-03-17T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 848,
+    "degradation": 19.679999999999986,
+    "vibration": 30.53881356361389
+  },
+  {
+    "timestamp": "2026-03-17T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 849,
+    "degradation": 19.679999999999986,
+    "vibration": 30.51296342661052
+  },
+  {
+    "timestamp": "2026-03-17T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 850,
+    "degradation": 19.799999999999986,
+    "vibration": 30.696825944778237
+  },
+  {
+    "timestamp": "2026-03-17T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 851,
+    "degradation": 19.799999999999986,
+    "vibration": 30.68164896287452
+  },
+  {
+    "timestamp": "2026-03-17T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 852,
+    "degradation": 19.799999999999986,
+    "vibration": 30.69151352715309
+  },
+  {
+    "timestamp": "2026-03-17T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 853,
+    "degradation": 19.799999999999986,
+    "vibration": 30.700368233726472
+  },
+  {
+    "timestamp": "2026-03-17T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 854,
+    "degradation": 19.799999999999986,
+    "vibration": 30.70251829734313
+  },
+  {
+    "timestamp": "2026-03-17T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 855,
+    "degradation": 19.919999999999987,
+    "vibration": 30.862277748545015
+  },
+  {
+    "timestamp": "2026-03-17T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 856,
+    "degradation": 19.919999999999987,
+    "vibration": 30.888500840726618
+  },
+  {
+    "timestamp": "2026-03-17T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 857,
+    "degradation": 19.919999999999987,
+    "vibration": 30.862315119078556
+  },
+  {
+    "timestamp": "2026-03-17T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 858,
+    "degradation": 19.919999999999987,
+    "vibration": 30.894820366025584
+  },
+  {
+    "timestamp": "2026-03-17T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 859,
+    "degradation": 19.919999999999987,
+    "vibration": 30.892235585348132
+  },
+  {
+    "timestamp": "2026-03-17T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 860,
+    "degradation": 20.03999999999999,
+    "vibration": 31.06653110806544
+  },
+  {
+    "timestamp": "2026-03-17T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 861,
+    "degradation": 20.03999999999999,
+    "vibration": 31.05667789256368
+  },
+  {
+    "timestamp": "2026-03-17T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 862,
+    "degradation": 20.03999999999999,
+    "vibration": 31.07039314434127
+  },
+  {
+    "timestamp": "2026-03-17T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 863,
+    "degradation": 20.03999999999999,
+    "vibration": 31.062175609159763
+  },
+  {
+    "timestamp": "2026-03-18T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 864,
+    "degradation": 20.03999999999999,
+    "vibration": 31.054094739744443
+  },
+  {
+    "timestamp": "2026-03-18T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 865,
+    "degradation": 20.15999999999999,
+    "vibration": 31.241217037652248
+  },
+  {
+    "timestamp": "2026-03-18T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 866,
+    "degradation": 20.15999999999999,
+    "vibration": 31.240992391959455
+  },
+  {
+    "timestamp": "2026-03-18T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 867,
+    "degradation": 20.15999999999999,
+    "vibration": 31.239944676496666
+  },
+  {
+    "timestamp": "2026-03-18T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 868,
+    "degradation": 20.15999999999999,
+    "vibration": 31.24003369581372
+  },
+  {
+    "timestamp": "2026-03-18T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 869,
+    "degradation": 20.15999999999999,
+    "vibration": 31.25758855618438
+  },
+  {
+    "timestamp": "2026-03-18T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 870,
+    "degradation": 20.27999999999999,
+    "vibration": 31.401050647998073
+  },
+  {
+    "timestamp": "2026-03-18T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 871,
+    "degradation": 20.27999999999999,
+    "vibration": 31.417880044654243
+  },
+  {
+    "timestamp": "2026-03-18T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 872,
+    "degradation": 20.27999999999999,
+    "vibration": 31.423537927813577
+  },
+  {
+    "timestamp": "2026-03-18T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 873,
+    "degradation": 20.27999999999999,
+    "vibration": 31.43351932337865
+  },
+  {
+    "timestamp": "2026-03-18T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 874,
+    "degradation": 20.27999999999999,
+    "vibration": 31.432439081221464
+  },
+  {
+    "timestamp": "2026-03-18T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 875,
+    "degradation": 20.39999999999999,
+    "vibration": 31.586601392422992
+  },
+  {
+    "timestamp": "2026-03-18T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 876,
+    "degradation": 20.39999999999999,
+    "vibration": 31.5821053331882
+  },
+  {
+    "timestamp": "2026-03-18T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 877,
+    "degradation": 20.39999999999999,
+    "vibration": 31.595741703668477
+  },
+  {
+    "timestamp": "2026-03-18T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 878,
+    "degradation": 20.39999999999999,
+    "vibration": 31.6152554311782
+  },
+  {
+    "timestamp": "2026-03-18T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 879,
+    "degradation": 20.39999999999999,
+    "vibration": 31.597438549973813
+  },
+  {
+    "timestamp": "2026-03-18T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 880,
+    "degradation": 20.519999999999992,
+    "vibration": 31.76277002972343
+  },
+  {
+    "timestamp": "2026-03-18T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 881,
+    "degradation": 20.519999999999992,
+    "vibration": 31.79474418702133
+  },
+  {
+    "timestamp": "2026-03-18T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 882,
+    "degradation": 20.519999999999992,
+    "vibration": 34.23858843447903
+  },
+  {
+    "timestamp": "2026-03-18T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 883,
+    "degradation": 20.519999999999992,
+    "vibration": 31.762069010151794
+  },
+  {
+    "timestamp": "2026-03-18T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 884,
+    "degradation": 20.519999999999992,
+    "vibration": 31.799925877070024
+  },
+  {
+    "timestamp": "2026-03-18T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 885,
+    "degradation": 20.639999999999993,
+    "vibration": 31.967810540326784
+  },
+  {
+    "timestamp": "2026-03-18T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 886,
+    "degradation": 20.639999999999993,
+    "vibration": 31.95042437568061
+  },
+  {
+    "timestamp": "2026-03-18T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 887,
+    "degradation": 20.639999999999993,
+    "vibration": 31.95935382855517
+  },
+  {
+    "timestamp": "2026-03-19T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 888,
+    "degradation": 20.639999999999993,
+    "vibration": 31.953241698201104
+  },
+  {
+    "timestamp": "2026-03-19T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 889,
+    "degradation": 20.639999999999993,
+    "vibration": 31.97020255971225
+  },
+  {
+    "timestamp": "2026-03-19T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 890,
+    "degradation": 20.759999999999994,
+    "vibration": 32.12511259584208
+  },
+  {
+    "timestamp": "2026-03-19T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 891,
+    "degradation": 20.759999999999994,
+    "vibration": 32.15335789075914
+  },
+  {
+    "timestamp": "2026-03-19T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 892,
+    "degradation": 20.759999999999994,
+    "vibration": 32.13326836085052
+  },
+  {
+    "timestamp": "2026-03-19T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 893,
+    "degradation": 20.759999999999994,
+    "vibration": 32.1261477507526
+  },
+  {
+    "timestamp": "2026-03-19T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 894,
+    "degradation": 20.759999999999994,
+    "vibration": 32.13651596475005
+  },
+  {
+    "timestamp": "2026-03-19T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 895,
+    "degradation": 20.879999999999995,
+    "vibration": 32.31095872517535
+  },
+  {
+    "timestamp": "2026-03-19T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 896,
+    "degradation": 20.879999999999995,
+    "vibration": 32.31772528628618
+  },
+  {
+    "timestamp": "2026-03-19T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 897,
+    "degradation": 20.879999999999995,
+    "vibration": 32.31831348716591
+  },
+  {
+    "timestamp": "2026-03-19T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 898,
+    "degradation": 20.879999999999995,
+    "vibration": 32.30098868328994
+  },
+  {
+    "timestamp": "2026-03-19T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 899,
+    "degradation": 20.879999999999995,
+    "vibration": 32.316801874248085
+  },
+  {
+    "timestamp": "2026-03-19T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 900,
+    "degradation": 20.999999999999996,
+    "vibration": 32.50841168420432
+  },
+  {
+    "timestamp": "2026-03-19T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 901,
+    "degradation": 20.999999999999996,
+    "vibration": 32.482715776121545
+  },
+  {
+    "timestamp": "2026-03-19T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 902,
+    "degradation": 20.999999999999996,
+    "vibration": 32.50517627009828
+  },
+  {
+    "timestamp": "2026-03-19T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 903,
+    "degradation": 20.999999999999996,
+    "vibration": 32.51001956669368
+  },
+  {
+    "timestamp": "2026-03-19T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 904,
+    "degradation": 20.999999999999996,
+    "vibration": 32.49700349622008
+  },
+  {
+    "timestamp": "2026-03-19T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 905,
+    "degradation": 21.119999999999997,
+    "vibration": 32.68049455390932
+  },
+  {
+    "timestamp": "2026-03-19T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 906,
+    "degradation": 21.119999999999997,
+    "vibration": 32.69388617540952
+  },
+  {
+    "timestamp": "2026-03-19T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 907,
+    "degradation": 21.119999999999997,
+    "vibration": 32.68657117313617
+  },
+  {
+    "timestamp": "2026-03-19T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 908,
+    "degradation": 21.119999999999997,
+    "vibration": 32.69797668854771
+  },
+  {
+    "timestamp": "2026-03-19T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 909,
+    "degradation": 21.119999999999997,
+    "vibration": 32.67376421547127
+  },
+  {
+    "timestamp": "2026-03-19T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 910,
+    "degradation": 21.24,
+    "vibration": 32.84450637997628
+  },
+  {
+    "timestamp": "2026-03-19T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 911,
+    "degradation": 21.24,
+    "vibration": 32.876408357056796
+  },
+  {
+    "timestamp": "2026-03-20T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 912,
+    "degradation": 21.24,
+    "vibration": 32.87111954456502
+  },
+  {
+    "timestamp": "2026-03-20T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 913,
+    "degradation": 21.24,
+    "vibration": 32.85540138069348
+  },
+  {
+    "timestamp": "2026-03-20T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 914,
+    "degradation": 21.24,
+    "vibration": 32.84015736028241
+  },
+  {
+    "timestamp": "2026-03-20T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 915,
+    "degradation": 21.36,
+    "vibration": 33.0568958976771
+  },
+  {
+    "timestamp": "2026-03-20T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 916,
+    "degradation": 21.36,
+    "vibration": 33.037181733015466
+  },
+  {
+    "timestamp": "2026-03-20T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 917,
+    "degradation": 21.36,
+    "vibration": 33.02697472467449
+  },
+  {
+    "timestamp": "2026-03-20T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 918,
+    "degradation": 21.36,
+    "vibration": 33.02969121155127
+  },
+  {
+    "timestamp": "2026-03-20T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 919,
+    "degradation": 21.36,
+    "vibration": 33.0396185190444
+  },
+  {
+    "timestamp": "2026-03-20T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 920,
+    "degradation": 21.48,
+    "vibration": 33.2163308134384
+  },
+  {
+    "timestamp": "2026-03-20T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 921,
+    "degradation": 21.48,
+    "vibration": 33.20993636797861
+  },
+  {
+    "timestamp": "2026-03-20T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 922,
+    "degradation": 21.48,
+    "vibration": 33.2292477324632
+  },
+  {
+    "timestamp": "2026-03-20T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 923,
+    "degradation": 21.48,
+    "vibration": 35.45928113530437
+  },
+  {
+    "timestamp": "2026-03-20T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 924,
+    "degradation": 21.48,
+    "vibration": 33.23715171913926
+  },
+  {
+    "timestamp": "2026-03-20T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 925,
+    "degradation": 21.6,
+    "vibration": 33.3996937825248
+  },
+  {
+    "timestamp": "2026-03-20T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 926,
+    "degradation": 21.6,
+    "vibration": 33.39643824351088
+  },
+  {
+    "timestamp": "2026-03-20T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 927,
+    "degradation": 21.6,
+    "vibration": 33.4109873092851
+  },
+  {
+    "timestamp": "2026-03-20T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 928,
+    "degradation": 21.6,
+    "vibration": 33.38431179593911
+  },
+  {
+    "timestamp": "2026-03-20T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 929,
+    "degradation": 21.6,
+    "vibration": 33.388699359770676
+  },
+  {
+    "timestamp": "2026-03-20T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 930,
+    "degradation": 21.720000000000002,
+    "vibration": 33.59913856533465
+  },
+  {
+    "timestamp": "2026-03-20T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 931,
+    "degradation": 21.720000000000002,
+    "vibration": 33.56915517069312
+  },
+  {
+    "timestamp": "2026-03-20T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 932,
+    "degradation": 21.720000000000002,
+    "vibration": 33.59335054405492
+  },
+  {
+    "timestamp": "2026-03-20T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 933,
+    "degradation": 21.720000000000002,
+    "vibration": 33.581773266855706
+  },
+  {
+    "timestamp": "2026-03-20T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 934,
+    "degradation": 21.720000000000002,
+    "vibration": 33.58453518006226
+  },
+  {
+    "timestamp": "2026-03-20T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 935,
+    "degradation": 21.840000000000003,
+    "vibration": 33.772004524585306
+  },
+  {
+    "timestamp": "2026-03-21T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 936,
+    "degradation": 21.840000000000003,
+    "vibration": 33.742657168990505
+  },
+  {
+    "timestamp": "2026-03-21T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 937,
+    "degradation": 21.840000000000003,
+    "vibration": 33.760080075763106
+  },
+  {
+    "timestamp": "2026-03-21T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 938,
+    "degradation": 21.840000000000003,
+    "vibration": 33.754764514903854
+  },
+  {
+    "timestamp": "2026-03-21T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 939,
+    "degradation": 21.840000000000003,
+    "vibration": 33.742847464397435
+  },
+  {
+    "timestamp": "2026-03-21T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 940,
+    "degradation": 21.960000000000004,
+    "vibration": 33.92900373937632
+  },
+  {
+    "timestamp": "2026-03-21T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 941,
+    "degradation": 21.960000000000004,
+    "vibration": 33.93470346101593
+  },
+  {
+    "timestamp": "2026-03-21T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 942,
+    "degradation": 21.960000000000004,
+    "vibration": 33.94567902141798
+  },
+  {
+    "timestamp": "2026-03-21T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 943,
+    "degradation": 21.960000000000004,
+    "vibration": 33.92104511754147
+  },
+  {
+    "timestamp": "2026-03-21T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 944,
+    "degradation": 21.960000000000004,
+    "vibration": 33.95086082272951
+  },
+  {
+    "timestamp": "2026-03-21T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 945,
+    "degradation": 22.080000000000005,
+    "vibration": 34.12810861251056
+  },
+  {
+    "timestamp": "2026-03-21T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 946,
+    "degradation": 22.080000000000005,
+    "vibration": 34.106649518188206
+  },
+  {
+    "timestamp": "2026-03-21T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 947,
+    "degradation": 22.080000000000005,
+    "vibration": 34.136211476310834
+  },
+  {
+    "timestamp": "2026-03-21T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 948,
+    "degradation": 22.080000000000005,
+    "vibration": 34.105610474163306
+  },
+  {
+    "timestamp": "2026-03-21T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 949,
+    "degradation": 22.080000000000005,
+    "vibration": 34.13031261554502
+  },
+  {
+    "timestamp": "2026-03-21T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 950,
+    "degradation": 22.200000000000006,
+    "vibration": 34.306467829774355
+  },
+  {
+    "timestamp": "2026-03-21T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 951,
+    "degradation": 22.200000000000006,
+    "vibration": 34.294118148062125
+  },
+  {
+    "timestamp": "2026-03-21T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 952,
+    "degradation": 22.200000000000006,
+    "vibration": 34.290082806902944
+  },
+  {
+    "timestamp": "2026-03-21T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 953,
+    "degradation": 22.200000000000006,
+    "vibration": 34.295073934863
+  },
+  {
+    "timestamp": "2026-03-21T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 954,
+    "degradation": 22.200000000000006,
+    "vibration": 34.28717978020084
+  },
+  {
+    "timestamp": "2026-03-21T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 955,
+    "degradation": 22.320000000000007,
+    "vibration": 34.486730085081355
+  },
+  {
+    "timestamp": "2026-03-21T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 956,
+    "degradation": 22.320000000000007,
+    "vibration": 34.46971665291351
+  },
+  {
+    "timestamp": "2026-03-21T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 957,
+    "degradation": 22.320000000000007,
+    "vibration": 34.46215845720843
+  },
+  {
+    "timestamp": "2026-03-21T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 958,
+    "degradation": 22.320000000000007,
+    "vibration": 34.48310301958013
+  },
+  {
+    "timestamp": "2026-03-21T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 959,
+    "degradation": 22.320000000000007,
+    "vibration": 38.69349464545411
+  },
+  {
+    "timestamp": "2026-03-22T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 960,
+    "degradation": 22.44000000000001,
+    "vibration": 34.65220879751687
+  },
+  {
+    "timestamp": "2026-03-22T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 961,
+    "degradation": 22.44000000000001,
+    "vibration": 34.65408602696368
+  },
+  {
+    "timestamp": "2026-03-22T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 962,
+    "degradation": 22.44000000000001,
+    "vibration": 34.6612730599642
+  },
+  {
+    "timestamp": "2026-03-22T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 963,
+    "degradation": 22.44000000000001,
+    "vibration": 34.646807836659825
+  },
+  {
+    "timestamp": "2026-03-22T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 964,
+    "degradation": 22.44000000000001,
+    "vibration": 34.656010861496384
+  },
+  {
+    "timestamp": "2026-03-22T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 965,
+    "degradation": 22.56000000000001,
+    "vibration": 34.84730685118138
+  },
+  {
+    "timestamp": "2026-03-22T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 966,
+    "degradation": 22.56000000000001,
+    "vibration": 34.82505151883437
+  },
+  {
+    "timestamp": "2026-03-22T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 967,
+    "degradation": 22.56000000000001,
+    "vibration": 34.83728516314706
+  },
+  {
+    "timestamp": "2026-03-22T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 968,
+    "degradation": 22.56000000000001,
+    "vibration": 34.82874629001357
+  },
+  {
+    "timestamp": "2026-03-22T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 969,
+    "degradation": 22.56000000000001,
+    "vibration": 34.831857025492646
+  },
+  {
+    "timestamp": "2026-03-22T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 970,
+    "degradation": 22.68000000000001,
+    "vibration": 35.01645756025752
+  },
+  {
+    "timestamp": "2026-03-22T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 971,
+    "degradation": 22.68000000000001,
+    "vibration": 35.03951211175862
+  },
+  {
+    "timestamp": "2026-03-22T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 972,
+    "degradation": 22.68000000000001,
+    "vibration": 35.02733842650496
+  },
+  {
+    "timestamp": "2026-03-22T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 973,
+    "degradation": 22.68000000000001,
+    "vibration": 35.02851900507855
+  },
+  {
+    "timestamp": "2026-03-22T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 974,
+    "degradation": 22.68000000000001,
+    "vibration": 35.03456607185764
+  },
+  {
+    "timestamp": "2026-03-22T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 975,
+    "degradation": 22.80000000000001,
+    "vibration": 35.20800706776058
+  },
+  {
+    "timestamp": "2026-03-22T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 976,
+    "degradation": 22.80000000000001,
+    "vibration": 35.21609976977563
+  },
+  {
+    "timestamp": "2026-03-22T17:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 977,
+    "degradation": 22.80000000000001,
+    "vibration": 35.193177491971525
+  },
+  {
+    "timestamp": "2026-03-22T18:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 978,
+    "degradation": 22.80000000000001,
+    "vibration": 35.19942124171669
+  },
+  {
+    "timestamp": "2026-03-22T19:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 979,
+    "degradation": 22.80000000000001,
+    "vibration": 35.192976303379325
+  },
+  {
+    "timestamp": "2026-03-22T20:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 980,
+    "degradation": 22.920000000000012,
+    "vibration": 35.36807870560123
+  },
+  {
+    "timestamp": "2026-03-22T21:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 981,
+    "degradation": 22.920000000000012,
+    "vibration": 35.37688242573538
+  },
+  {
+    "timestamp": "2026-03-22T22:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 982,
+    "degradation": 22.920000000000012,
+    "vibration": 35.37671955787388
+  },
+  {
+    "timestamp": "2026-03-22T23:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 983,
+    "degradation": 22.920000000000012,
+    "vibration": 40.22229096841882
+  },
+  {
+    "timestamp": "2026-03-23T00:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 984,
+    "degradation": 22.920000000000012,
+    "vibration": 35.38754091095605
+  },
+  {
+    "timestamp": "2026-03-23T01:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 985,
+    "degradation": 23.040000000000013,
+    "vibration": 35.54634616938085
+  },
+  {
+    "timestamp": "2026-03-23T02:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 986,
+    "degradation": 23.040000000000013,
+    "vibration": 35.55430448760407
+  },
+  {
+    "timestamp": "2026-03-23T03:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 987,
+    "degradation": 23.040000000000013,
+    "vibration": 35.55739784119549
+  },
+  {
+    "timestamp": "2026-03-23T04:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 988,
+    "degradation": 23.040000000000013,
+    "vibration": 35.54041619012721
+  },
+  {
+    "timestamp": "2026-03-23T05:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 989,
+    "degradation": 23.040000000000013,
+    "vibration": 35.549032132660564
+  },
+  {
+    "timestamp": "2026-03-23T06:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 990,
+    "degradation": 23.160000000000014,
+    "vibration": 35.74282331400585
+  },
+  {
+    "timestamp": "2026-03-23T07:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 991,
+    "degradation": 23.160000000000014,
+    "vibration": 35.720059896839516
+  },
+  {
+    "timestamp": "2026-03-23T08:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 992,
+    "degradation": 23.160000000000014,
+    "vibration": 35.72810367895102
+  },
+  {
+    "timestamp": "2026-03-23T09:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 993,
+    "degradation": 23.160000000000014,
+    "vibration": 35.723110698829345
+  },
+  {
+    "timestamp": "2026-03-23T10:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 994,
+    "degradation": 23.160000000000014,
+    "vibration": 35.753118508540446
+  },
+  {
+    "timestamp": "2026-03-23T11:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 995,
+    "degradation": 23.280000000000015,
+    "vibration": 35.92016099543619
+  },
+  {
+    "timestamp": "2026-03-23T12:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 996,
+    "degradation": 23.280000000000015,
+    "vibration": 35.925406783851955
+  },
+  {
+    "timestamp": "2026-03-23T13:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 997,
+    "degradation": 23.280000000000015,
+    "vibration": 35.907760081288494
+  },
+  {
+    "timestamp": "2026-03-23T14:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 998,
+    "degradation": 23.280000000000015,
+    "vibration": 35.92109018706391
+  },
+  {
+    "timestamp": "2026-03-23T15:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 999,
+    "degradation": 23.280000000000015,
+    "vibration": 35.919314358316164
+  },
+  {
+    "timestamp": "2026-03-23T16:00:00",
+    "machine_id": "MOTOR_01",
+    "run_time": 1000,
+    "degradation": 23.400000000000016,
+    "vibration": 36.085282168275214
+  }
+]

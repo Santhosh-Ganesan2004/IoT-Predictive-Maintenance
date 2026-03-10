@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+streamlit-autorefresh
+pandas
+plotly
+requests
+scikit-learn
